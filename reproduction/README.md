@@ -24,7 +24,7 @@ The script verifies each file hash, builds every proof, and records the axioms u
 | GitHub-hosted computer, [December 26, 2026 run](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52038667578) | Release 29/29 · full project 81/81 · LiveTurn 1/1 | **PASS** |
 | Independent reviewer | Complete package | Outstanding |
 
-The second computer could not obtain the compiled Mathlib library, so the 41 files that depend upon Mathlib were not rebuilt there. The GitHub-hosted computer obtained that library and rebuilt all 111 files, with the same theorems and axioms as the published results. The Claude assistant helped prepare the package, wrote LiveTurn, and configured the GitHub rebuild. These results demonstrate agreement on other computers rather than independent human review. An independent result should record the reviewer, computer, source hash, and final outcome.
+The second computer could not obtain the compiled Mathlib library, so the 41 files requiring Mathlib were not rebuilt there. The GitHub-hosted computer obtained the library and rebuilt all 111 files, with the same theorems and axioms as the published results. The Claude assistant helped prepare the package, wrote LiveTurn, and configured the GitHub rebuild. These results demonstrate agreement on other computers rather than independent human review. An independent result should record the reviewer, computer, source hash, and final outcome.
 
 ## Material status
 
