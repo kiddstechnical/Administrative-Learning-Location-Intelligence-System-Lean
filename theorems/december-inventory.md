@@ -1,16 +1,16 @@
 # 📚 December theorem inventory
 
-This inventory lists the 667 distinct stated theorems recorded in the December 26, 2026 host report. Each entry links to its original declaration in the imported source. The axioms column names the standard Lean principles on which a result depends. Generated helper facts remain in the [published result files](../source/r0222/published) and are excluded from this list.
+This inventory lists the 694 distinct stated theorems recorded in the December 26, 2026 host report. Each entry links to its original declaration in the imported source. The axioms column names the standard Lean principles on which a result depends. Generated helper facts remain in the [published result files](../source/r0222/published) and are excluded from this list.
 
 The number of theorems does not measure the importance of any individual result. Several statements confirm recorded values, examples, or definitions, while others establish general relationships within their stated models. The theorem name provides orientation, and the linked declaration remains the authority for its meaning. A theorem does not establish that an operating program satisfies the modeled conditions.
 
 | Axioms used | Stated theorems |
 |---|---:|
 | `propext` | 298 |
-| `Classical.choice`, `Quot.sound`, `propext` | 193 |
+| `Classical.choice`, `Quot.sound`, `propext` | 220 |
 | none | 124 |
 | `Quot.sound`, `propext` | 52 |
-| **Total** | **667** |
+| **Total** | **694** |
 
 | Theorem family | Modules | Stated theorems |
 |---|---:|---:|
@@ -21,6 +21,7 @@ The number of theorems does not measure the importance of any individual result.
 | Production closure models | 6 | 129 |
 | Computational and cognitive models | 12 | 171 |
 | How one question is answered | 1 | 15 |
+| H_people | 1 | 27 |
 | Supporting mathematical models | 19 | 231 |
 
 ## Release: authorized adoption
@@ -1025,5 +1026,39 @@ The number of theorems does not measure the importance of any individual result.
 | `ALLIS.Q6H.rank_one_work` | [105](../source/r0222/sources/full-project/TensorNetwork.lean#L105) | propext |
 | `ALLIS.Q6H.civic_storage_8` | [109](../source/r0222/sources/full-project/TensorNetwork.lean#L109) | none |
 | `ALLIS.Q6H.civic_work_8` | [111](../source/r0222/sources/full-project/TensorNetwork.lean#L111) | none |
+
+## H_people
+
+### `HPeople`
+
+| Theorem | Line | Axioms used |
+|---|---:|---|
+| `ALLIS.HPeople.space_complete` | [33](../source/r0222-h-people/HPeople.lean#L33) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.inner_is_sum_over_people` | [37](../source/r0222-h-people/HPeople.lean#L37) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.norm_sq_is_sum_over_people` | [42](../source/r0222-h-people/HPeople.lean#L42) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.dimension` | [56](../source/r0222-h-people/HPeople.lean#L56) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.parts_determine_state` | [61](../source/r0222-h-people/HPeople.lean#L61) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.setPart_own` | [72](../source/r0222-h-people/HPeople.lean#L72) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.setPart_other` | [78](../source/r0222-h-people/HPeople.lean#L78) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.place_own` | [88](../source/r0222-h-people/HPeople.lean#L88) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.place_other` | [90](../source/r0222-h-people/HPeople.lean#L90) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.people_orthogonal` | [94](../source/r0222-h-people/HPeople.lean#L94) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.place_keeps_length` | [106](../source/r0222-h-people/HPeople.lean#L106) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.saving_changes_only_the_owner` | [130](../source/r0222-h-people/HPeople.lean#L130) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.forgetting_empties_the_part` | [134](../source/r0222-h-people/HPeople.lean#L134) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.forgetting_leaves_everyone_else` | [137](../source/r0222-h-people/HPeople.lean#L137) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.refused_when_not_allowed` | [161](../source/r0222-h-people/HPeople.lean#L161) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.nobody_else_can_read` | [168](../source/r0222-h-people/HPeople.lean#L168) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.no_read_without_retrieval_permission` | [172](../source/r0222-h-people/HPeople.lean#L172) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.no_read_without_disclosure_permission` | [176](../source/r0222-h-people/HPeople.lean#L176) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.no_read_after_permission_is_revoked` | [180](../source/r0222-h-people/HPeople.lean#L180) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.no_read_when_permission_is_used_up` | [184](../source/r0222-h-people/HPeople.lean#L184) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.allowed_read_is_answered` | [189](../source/r0222-h-people/HPeople.lean#L189) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.read_gives_only_your_own_part` | [196](../source/r0222-h-people/HPeople.lean#L196) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.one_time_permission_works_once` | [212](../source/r0222-h-people/HPeople.lean#L212) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.read_reveals_nothing_about_others` | [223](../source/r0222-h-people/HPeople.lean#L223) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.others_saving_does_not_change_your_read` | [229](../source/r0222-h-people/HPeople.lean#L229) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.others_forgetting_does_not_change_your_read` | [234](../source/r0222-h-people/HPeople.lean#L234) | Classical.choice, Quot.sound, propext |
+| `ALLIS.HPeople.reading_is_not_model_packet_admission` | [239](../source/r0222-h-people/HPeople.lean#L239) | Classical.choice, Quot.sound, propext |
 
 [Principal results](README.md) · [Reproduction](../reproduction/README.md) · [Start here](../README.md)

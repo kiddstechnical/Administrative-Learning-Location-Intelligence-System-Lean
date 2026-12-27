@@ -2,7 +2,7 @@
 
 The October 3 report identifies 24 principal results across three workstreams. Each entry addresses a bounded mathematical relationship, rather than universal software correctness. Each result name links to its original Lean declaration in the imported December source. The registry links lead to the preserved October repository commit.
 
-Authorized adoption concerns permitted changes, conversational admission concerns authenticated information, and Hilbert separation concerns the limits of spatial and person-linked mathematical admission. The original DGM counterexample remains part of the mathematical record. Its disproof does not establish a current fault in the halted subsystem. The [December theorem inventory](december-inventory.md) lists the wider set of 667 stated theorems.
+Authorized adoption concerns permitted changes, conversational admission concerns authenticated information, and Hilbert separation concerns the limits of spatial and person-linked mathematical admission. The original DGM counterexample remains part of the mathematical record. Its disproof does not establish a current fault in the halted subsystem. The [December theorem inventory](december-inventory.md) lists the wider set of 694 stated theorems.
 
 ## R1 — authorized adoption
 
