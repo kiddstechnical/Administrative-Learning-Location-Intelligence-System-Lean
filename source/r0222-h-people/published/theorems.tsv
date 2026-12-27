@@ -1,0 +1,524 @@
+kind	origin	module	name	axioms
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain._sizeOf_1	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain._sizeOf_inst	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation._sizeOf_1	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation._sizeOf_inst	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation.mk._flat_ctor	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.PairEvidence._sizeOf_1	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.PairEvidence._sizeOf_inst	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.PairEvidence.mk._flat_ctor	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions._sizeOf_1	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions._sizeOf_inst	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions.mk._flat_ctor	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy._sizeOf_1	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy._sizeOf_inst	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract._sizeOf_1	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract._sizeOf_inst	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract.mk._flat_ctor	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification._sizeOf_1	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification._sizeOf_inst	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification.mk._flat_ctor	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.historicalJcp._sparseCasesOn_1	propext
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.historicalJcp.match_1	propext
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqPairEvidence.decEq.match_1	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqPermissions.decEq.match_1	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqProducerContract.decEq.match_1	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqQualification.decEq.match_1	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instReprDomain.repr.match_1	
+OTHER	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instReprPrivacy.repr.match_1	
+OTHER	AUTO	HPeople	ALLIS.HPeople.Memory._sizeOf_1	propext,Classical.choice,Quot.sound
+OTHER	AUTO	HPeople	ALLIS.HPeople.Memory._sizeOf_inst	propext,Classical.choice,Quot.sound
+OTHER	AUTO	HPeople	ALLIS.HPeople.Memory.mk._flat_ctor	propext,Classical.choice,Quot.sound
+OTHER	AUTO	HPeople	ALLIS.HPeople.Request._sizeOf_1	
+OTHER	AUTO	HPeople	ALLIS.HPeople.Request._sizeOf_inst	
+OTHER	AUTO	HPeople	ALLIS.HPeople.Request.mk._flat_ctor	
+OTHER	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence._sizeOf_1	
+OTHER	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence._sizeOf_inst	
+OTHER	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.mk._flat_ctor	
+OTHER	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain._sizeOf_1	
+OTHER	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain._sizeOf_inst	
+OTHER	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence._sizeOf_1	
+OTHER	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence._sizeOf_inst	
+OTHER	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence.mk._flat_ctor	
+OTHER	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence._sizeOf_1	
+OTHER	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence._sizeOf_inst	
+OTHER	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence.mk._flat_ctor	
+OTHER	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqCurrentJcpEvidence.decEq.match_1	
+OTHER	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqProspectiveHGeoTransitionEvidence.decEq.match_1	
+OTHER	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqSpatialSandboxEvidence.decEq.match_1	
+OTHER	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instReprHilbertDomain.repr.match_1	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Carrier	propext,Classical.choice,Quot.sound
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.casesOn	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.ctorElim	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.ctorElimType	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.ctorIdx	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hApp	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hApp.elim	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hCivic	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hCivic.elim	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hCommons	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hCommons.elim	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hGeo	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hGeo.elim	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hP	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hP.elim	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hPeople	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hPeople.elim	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hState	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hState.elim	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hT	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hT.elim	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hTime	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hTime.elim	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.noConfusion	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.noConfusionType	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.ofNat	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.rec	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.recOn	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation.casesOn	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation.collection	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation.consumer	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation.ctorIdx	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation.mk	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation.mk.noConfusion	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation.noConfusion	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation.noConfusionType	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation.privacy	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation.producer	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation.rec	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation.recOn	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation.sourceRef	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation.value	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.PairEvidence	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.PairEvidence.casesOn	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.PairEvidence.ctorIdx	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.PairEvidence.exactPairAuthority	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.PairEvidence.mk	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.PairEvidence.mk.noConfusion	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.PairEvidence.noConfusion	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.PairEvidence.noConfusionType	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.PairEvidence.rec	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.PairEvidence.recOn	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.PairEvidence.semanticCompatible	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions.casesOn	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions.contextualUse	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions.ctorIdx	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions.disclose	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions.jcpAdmission	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions.mk	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions.mk.noConfusion	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions.noConfusion	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions.noConfusionType	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions.persist	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions.publish	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions.rec	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions.recOn	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions.retrieve	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.casesOn	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.ctorElim	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.ctorElimType	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.ctorIdx	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.mixed	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.mixed.elim	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.noConfusion	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.noConfusionType	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.notApplicable	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.notApplicable.elim	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.ofNat	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.privateData	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.privateData.elim	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.publicData	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.publicData.elim	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.rec	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.recOn	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.secretData	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.secretData.elim	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.unresolved	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.unresolved.elim	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract.casesOn	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract.component	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract.ctorIdx	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract.metric	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract.mk	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract.mk.noConfusion	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract.model	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract.noConfusion	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract.noConfusionType	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract.normalization	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract.preprocessing	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract.rec	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract.recOn	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract.revision	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification.accuracyQualified	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification.carrierMatched	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification.casesOn	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification.ctorIdx	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification.mk	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification.mk.noConfusion	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification.modelToSource	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification.noConfusion	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification.noConfusionType	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification.provenanceValidated	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification.rec	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification.recOn	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification.semanticValidated	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification.sourceToRuntime	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.compareDistance	propext,Classical.choice,Quot.sound
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.comparisonGate	propext,Classical.choice,Quot.sound
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.contextReady	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.fixtureNoPermission	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.fixtureObservation	propext,Classical.choice,Quot.sound
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.fixtureProducer	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.fixtureQualified	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.historicalJcp	propext
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqDomain	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqPairEvidence	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqPairEvidence.decEq	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqPermissions	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqPermissions.decEq	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqPrivacy	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqProducerContract	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqProducerContract.decEq	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqQualification	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqQualification.decEq	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instReprDomain	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instReprDomain.repr	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instReprPairEvidence	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instReprPairEvidence.repr	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instReprPermissions	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instReprPermissions.repr	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instReprPrivacy	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instReprPrivacy.repr	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instReprProducerContract	propext
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instReprProducerContract.repr	propext
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instReprQualification	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instReprQualification.repr	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.jcpReady	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.persistReady	
+OTHER	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.qualified	
+OTHER	USER	H384	ALLIS.H384Candidate.H384	propext,Classical.choice,Quot.sound
+OTHER	USER	H384	ALLIS.H384Candidate.Normalized	propext,Classical.choice,Quot.sound
+OTHER	USER	H384	ALLIS.H384Candidate.normalize	propext,Classical.choice,Quot.sound
+OTHER	USER	HPeople	ALLIS.HPeople.Memory	propext,Classical.choice,Quot.sound
+OTHER	USER	HPeople	ALLIS.HPeople.Memory.casesOn	propext,Classical.choice,Quot.sound
+OTHER	USER	HPeople	ALLIS.HPeople.Memory.ctorIdx	propext,Classical.choice,Quot.sound
+OTHER	USER	HPeople	ALLIS.HPeople.Memory.mk	propext,Classical.choice,Quot.sound
+OTHER	USER	HPeople	ALLIS.HPeople.Memory.mk.noConfusion	propext,Classical.choice,Quot.sound
+OTHER	USER	HPeople	ALLIS.HPeople.Memory.noConfusion	propext,Classical.choice,Quot.sound
+OTHER	USER	HPeople	ALLIS.HPeople.Memory.noConfusionType	propext,Classical.choice,Quot.sound
+OTHER	USER	HPeople	ALLIS.HPeople.Memory.observation	propext,Classical.choice,Quot.sound
+OTHER	USER	HPeople	ALLIS.HPeople.Memory.owner	propext,Classical.choice,Quot.sound
+OTHER	USER	HPeople	ALLIS.HPeople.Memory.rec	propext,Classical.choice,Quot.sound
+OTHER	USER	HPeople	ALLIS.HPeople.Memory.recOn	propext,Classical.choice,Quot.sound
+OTHER	USER	HPeople	ALLIS.HPeople.Request	
+OTHER	USER	HPeople	ALLIS.HPeople.Request.casesOn	
+OTHER	USER	HPeople	ALLIS.HPeople.Request.ctorIdx	
+OTHER	USER	HPeople	ALLIS.HPeople.Request.mk	
+OTHER	USER	HPeople	ALLIS.HPeople.Request.mk.noConfusion	
+OTHER	USER	HPeople	ALLIS.HPeople.Request.noConfusion	
+OTHER	USER	HPeople	ALLIS.HPeople.Request.noConfusionType	
+OTHER	USER	HPeople	ALLIS.HPeople.Request.owner	
+OTHER	USER	HPeople	ALLIS.HPeople.Request.permissions	
+OTHER	USER	HPeople	ALLIS.HPeople.Request.qualification	
+OTHER	USER	HPeople	ALLIS.HPeople.Request.reader	
+OTHER	USER	HPeople	ALLIS.HPeople.Request.rec	
+OTHER	USER	HPeople	ALLIS.HPeople.Request.recOn	
+OTHER	USER	HPeople	ALLIS.HPeople.Request.revoked	
+OTHER	USER	HPeople	ALLIS.HPeople.Request.usesLeft	
+OTHER	USER	HPeople	ALLIS.HPeople.Space	propext,Classical.choice,Quot.sound
+OTHER	USER	HPeople	ALLIS.HPeople.allParts	propext,Classical.choice,Quot.sound
+OTHER	USER	HPeople	ALLIS.HPeople.allowed	
+OTHER	USER	HPeople	ALLIS.HPeople.forget	propext,Classical.choice,Quot.sound
+OTHER	USER	HPeople	ALLIS.HPeople.place	propext,Classical.choice,Quot.sound
+OTHER	USER	HPeople	ALLIS.HPeople.read	propext,Classical.choice,Quot.sound
+OTHER	USER	HPeople	ALLIS.HPeople.save	propext,Classical.choice,Quot.sound
+OTHER	USER	HPeople	ALLIS.HPeople.setPart	propext,Classical.choice,Quot.sound
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.applicationAuthorityOwnerCorrespondence	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.authorityChainInstalled	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.casesOn	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.ctorIdx	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.hCommonsFieldPresent	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.hGeoFieldPresent	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.hPFieldPresent	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.hPeopleFieldPresent	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.mk	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.mk.noConfusion	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.noConfusion	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.noConfusionType	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.qualificationRootCorrespondence	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.rec	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.recOn	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.spatialFieldPresent	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.tensorGeoFieldPresent	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain.casesOn	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain.ctorElim	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain.ctorElimType	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain.ctorIdx	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain.hGeo	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain.hGeo.elim	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain.hP	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain.hP.elim	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain.hPeople	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain.hPeople.elim	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain.noConfusion	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain.noConfusionType	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain.ofNat	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain.rec	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain.recOn	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence.applicationAuthorityOwnerCorrespondence	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence.authorityChainInstalled	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence.casesOn	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence.ctorIdx	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence.jcpFieldInstalled	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence.mk	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence.mk.noConfusion	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence.noConfusion	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence.noConfusionType	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence.qualificationRootCorrespondence	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence.rec	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence.recOn	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence.staticValuePlaneQualified	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence.casesOn	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence.ctorIdx	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence.evaluated	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence.hAppHGeoAdmissionCorrespondence	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence.mk	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence.mk.noConfusion	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence.noConfusion	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence.noConfusionType	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence.promoted	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence.rec	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence.recOn	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence.sourceQualified	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence.staged	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence.tensorGeoCorrespondence	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.authorizedJcpTransitionReady	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.currentJcpEvidence	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.currentJcpHilbertTensorSpatialFieldPresent	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.currentJcpTopLevelFields	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.domainFieldPresent	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.hAppHGeoStaticAdmissionCorrespondence	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqCurrentJcpEvidence	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqCurrentJcpEvidence.decEq	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqHilbertDomain	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqProspectiveHGeoTransitionEvidence	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqProspectiveHGeoTransitionEvidence.decEq	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqSpatialSandboxEvidence	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqSpatialSandboxEvidence.decEq	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instReprCurrentJcpEvidence	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instReprCurrentJcpEvidence.repr	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instReprHilbertDomain	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instReprHilbertDomain.repr	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instReprProspectiveHGeoTransitionEvidence	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instReprProspectiveHGeoTransitionEvidence.repr	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instReprSpatialSandboxEvidence	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instReprSpatialSandboxEvidence.repr	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.liveJcpAdmission	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.prospectiveHGeoLiveAdmissionReady	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.qualifiedSpatialSandboxEvidence	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.r10ProspectiveHGeoState	
+OTHER	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.spatialToHGeoStaticValuePlaneReady	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.compareDistance.eq_1	propext,Classical.choice,Quot.sound
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.comparisonGate.eq_1	propext,Classical.choice,Quot.sound
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.contextReady.eq_1	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqDomain._proof_1	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqDomain._proof_2	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqPairEvidence.decEq._proof_1	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqPairEvidence.decEq._proof_2	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqPairEvidence.decEq._proof_3	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqPermissions.decEq._proof_1	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqPermissions.decEq._proof_2	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqPermissions.decEq._proof_3	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqPermissions.decEq._proof_4	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqPermissions.decEq._proof_5	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqPermissions.decEq._proof_6	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqPermissions.decEq._proof_7	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqPrivacy._proof_1	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqPrivacy._proof_2	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqProducerContract.decEq._proof_1	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqProducerContract.decEq._proof_2	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqProducerContract.decEq._proof_3	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqProducerContract.decEq._proof_4	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqProducerContract.decEq._proof_5	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqProducerContract.decEq._proof_6	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqProducerContract.decEq._proof_7	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqQualification.decEq._proof_1	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqQualification.decEq._proof_2	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqQualification.decEq._proof_3	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqQualification.decEq._proof_4	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqQualification.decEq._proof_5	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqQualification.decEq._proof_6	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.instDecidableEqQualification.decEq._proof_7	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.jcpReady.eq_1	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.persistReady.eq_1	
+THEOREM	AUTO	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.qualified.eq_1	
+THEOREM	AUTO	H384	ALLIS.H384Candidate.Normalized.eq_1	propext,Classical.choice,Quot.sound
+THEOREM	AUTO	H384	ALLIS.H384Candidate.normalize.eq_1	propext,Classical.choice,Quot.sound
+THEOREM	AUTO	HPeople	ALLIS.HPeople.Space._proof_1	propext
+THEOREM	AUTO	HPeople	ALLIS.HPeople.allParts._proof_1	propext,Classical.choice,Quot.sound
+THEOREM	AUTO	HPeople	ALLIS.HPeople.allParts._proof_2	propext,Classical.choice,Quot.sound
+THEOREM	AUTO	HPeople	ALLIS.HPeople.allParts._proof_3	propext,Classical.choice,Quot.sound
+THEOREM	AUTO	HPeople	ALLIS.HPeople.allParts._proof_4	propext,Classical.choice,Quot.sound
+THEOREM	AUTO	HPeople	ALLIS.HPeople.allowed.eq_1	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqCurrentJcpEvidence.decEq._proof_1	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqCurrentJcpEvidence.decEq._proof_10	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqCurrentJcpEvidence.decEq._proof_2	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqCurrentJcpEvidence.decEq._proof_3	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqCurrentJcpEvidence.decEq._proof_4	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqCurrentJcpEvidence.decEq._proof_5	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqCurrentJcpEvidence.decEq._proof_6	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqCurrentJcpEvidence.decEq._proof_7	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqCurrentJcpEvidence.decEq._proof_8	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqCurrentJcpEvidence.decEq._proof_9	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqHilbertDomain._proof_1	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqHilbertDomain._proof_2	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqProspectiveHGeoTransitionEvidence.decEq._proof_1	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqProspectiveHGeoTransitionEvidence.decEq._proof_2	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqProspectiveHGeoTransitionEvidence.decEq._proof_3	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqProspectiveHGeoTransitionEvidence.decEq._proof_4	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqProspectiveHGeoTransitionEvidence.decEq._proof_5	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqProspectiveHGeoTransitionEvidence.decEq._proof_6	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqSpatialSandboxEvidence.decEq._proof_1	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqSpatialSandboxEvidence.decEq._proof_2	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqSpatialSandboxEvidence.decEq._proof_3	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqSpatialSandboxEvidence.decEq._proof_4	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqSpatialSandboxEvidence.decEq._proof_5	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqSpatialSandboxEvidence.decEq._proof_6	
+THEOREM	AUTO	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.instDecidableEqSpatialSandboxEvidence.decEq._proof_7	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hApp.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hCivic.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hCommons.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hGeo.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hP.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hPeople.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hState.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hT.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.hTime.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Domain.ofNat_ctorIdx	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation.mk.inj	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation.mk.injEq	propext
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Observation.mk.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.PairEvidence.mk.inj	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.PairEvidence.mk.injEq	propext
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.PairEvidence.mk.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions.mk.inj	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions.mk.injEq	propext
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Permissions.mk.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.mixed.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.notApplicable.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.ofNat_ctorIdx	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.privateData.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.publicData.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.secretData.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Privacy.unresolved.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract.mk.inj	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract.mk.injEq	propext
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.ProducerContract.mk.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification.mk.inj	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification.mk.injEq	propext
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.Qualification.mk.sizeOf_spec	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.carrier_complete	propext,Classical.choice,Quot.sound
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.civic_private_labels_distinct	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.comparison_authority_denied	propext,Classical.choice,Quot.sound
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.comparison_contract_required	propext,Classical.choice,Quot.sound
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.comparison_mismatch_denied	propext,Classical.choice,Quot.sound
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.comparison_result	propext,Classical.choice,Quot.sound
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.comparison_semantics_denied	propext,Classical.choice,Quot.sound
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.contextual_authority_required	propext
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.fixture_equal_vectors_incompatible_contracts	propext,Classical.choice,Quot.sound
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.fixture_qualification_not_authority	
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.historical_geo_nonadmitted	propext
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.historical_p_nonadmitted	propext
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.historical_people_nonadmitted	propext
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.jcp_authority_required	propext
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.jcp_field_required	propext
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.jcp_projection_required	propext
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.missing_runtime_correspondence	propext
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.missing_source_correspondence	propext
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.normalization_idempotent	propext,Classical.choice,Quot.sound
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.normalized_nonzero	propext,Classical.choice,Quot.sound
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.normalized_set_not_submodule	propext,Classical.choice,Quot.sound
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.persistence_authority_required	propext
+THEOREM	USER	ALLIS.Computational.HilbertFoundations	ALLIS.Computational.HilbertFoundations.temporal_labels_distinct	
+THEOREM	USER	H384	ALLIS.H384Candidate.coordinate_count	propext,Classical.choice,Quot.sound
+THEOREM	USER	H384	ALLIS.H384Candidate.distance_is_norm_difference	propext,Classical.choice,Quot.sound
+THEOREM	USER	H384	ALLIS.H384Candidate.finrank_eq_384	propext,Classical.choice,Quot.sound
+THEOREM	USER	H384	ALLIS.H384Candidate.inner_eq_coordinate_sum	propext,Classical.choice,Quot.sound
+THEOREM	USER	H384	ALLIS.H384Candidate.norm_sq_eq_coordinate_square_sum	propext,Classical.choice,Quot.sound
+THEOREM	USER	H384	ALLIS.H384Candidate.norm_sq_is_inner	propext,Classical.choice,Quot.sound
+THEOREM	USER	H384	ALLIS.H384Candidate.normalize_eq_self_of_normalized	propext,Classical.choice,Quot.sound
+THEOREM	USER	H384	ALLIS.H384Candidate.normalize_idempotent_nonzero	propext,Classical.choice,Quot.sound
+THEOREM	USER	H384	ALLIS.H384Candidate.normalize_nonzero_has_norm_one	propext,Classical.choice,Quot.sound
+THEOREM	USER	H384	ALLIS.H384Candidate.normalize_zero	propext,Classical.choice,Quot.sound
+THEOREM	USER	H384	ALLIS.H384Candidate.normalized_iff_norm_eq_one	propext,Classical.choice,Quot.sound
+THEOREM	USER	H384	ALLIS.H384Candidate.zero_not_normalized	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.Memory.mk.inj	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.Memory.mk.injEq	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.Memory.mk.sizeOf_spec	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.Request.mk.inj	
+THEOREM	USER	HPeople	ALLIS.HPeople.Request.mk.injEq	propext
+THEOREM	USER	HPeople	ALLIS.HPeople.Request.mk.sizeOf_spec	
+THEOREM	USER	HPeople	ALLIS.HPeople.allowed_read_is_answered	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.dimension	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.forgetting_empties_the_part	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.forgetting_leaves_everyone_else	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.inner_is_sum_over_people	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.no_read_after_permission_is_revoked	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.no_read_when_permission_is_used_up	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.no_read_without_disclosure_permission	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.no_read_without_retrieval_permission	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.nobody_else_can_read	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.norm_sq_is_sum_over_people	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.one_time_permission_works_once	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.others_forgetting_does_not_change_your_read	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.others_saving_does_not_change_your_read	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.parts_determine_state	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.people_orthogonal	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.place_keeps_length	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.place_other	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.place_own	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.read_gives_only_your_own_part	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.read_reveals_nothing_about_others	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.reading_is_not_model_packet_admission	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.refused_when_not_allowed	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.saving_changes_only_the_owner	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.setPart_other	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.setPart_own	propext,Classical.choice,Quot.sound
+THEOREM	USER	HPeople	ALLIS.HPeople.space_complete	propext,Classical.choice,Quot.sound
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.mk.inj	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.mk.injEq	propext
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.CurrentJcpEvidence.mk.sizeOf_spec	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain.hGeo.sizeOf_spec	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain.hP.sizeOf_spec	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain.hPeople.sizeOf_spec	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.HilbertDomain.ofNat_ctorIdx	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence.mk.inj	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence.mk.injEq	propext
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.ProspectiveHGeoTransitionEvidence.mk.sizeOf_spec	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence.mk.inj	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence.mk.injEq	propext
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.SpatialSandboxEvidence.mk.sizeOf_spec	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.absent_current_field_blocks_live_admission	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.current_hgeo_not_admitted_to_jcp	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.current_hp_not_admitted_to_jcp	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.current_hpeople_not_admitted_to_jcp	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.current_jcp_has_exactly_four_top_level_fields	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.current_jcp_has_no_hilbert_tensor_or_spatial_field_names	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.current_jcp_no_hilbert_admission	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.happ_x_hgeo_static_admission_correspondence	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.hp_is_not_hgeo	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.hpeople_is_not_hgeo	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.r10_static_hgeo_candidate_is_not_live_jcp_admission	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.source_history_or_static_candidate_cannot_override_current_nonadmission	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.spatial_sandbox_to_hgeo_static_value_plane	
+THEOREM	USER	HilbertJcpSeparationR3	ALLIS.HilbertJcpSeparation.static_hgeo_qualification_does_not_self_authorize	
