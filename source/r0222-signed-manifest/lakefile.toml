@@ -1,0 +1,6 @@
+name = "allisAuthorizedAdoption"
+version = "0.1.0"
+defaultTargets = ["ALLIS"]
+
+[[lean_lib]]
+name = "ALLIS"

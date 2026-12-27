@@ -1,0 +1,28 @@
+name: Rebuild the Lean proofs
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["source/r0222/**", ".github/workflows/rebuild.yml"]
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Rebuild every proof and compare with the published results
+        working-directory: source/r0222
+        run: python3 -u reproduce.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rebuild-results
+          path: |
+            source/r0222/rebuild-*/*/build.log
+            source/r0222/rebuild-*/*/theorems.tsv

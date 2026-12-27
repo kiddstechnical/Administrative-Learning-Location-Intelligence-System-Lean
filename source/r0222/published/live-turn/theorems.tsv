@@ -1,0 +1,207 @@
+kind	origin	module	name	axioms
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.Busy._sizeOf_1	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.Busy._sizeOf_inst	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.Busy.mk._flat_ctor	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.Call._sizeOf_1	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.Call._sizeOf_inst	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.Call.mk._flat_ctor	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.Event._sizeOf_1	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.Event._sizeOf_inst	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.Lane._sizeOf_1	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.Lane._sizeOf_inst	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.Question._sizeOf_1	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.Question._sizeOf_inst	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.Question.mk._flat_ctor	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.State._sizeOf_1	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.State._sizeOf_inst	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.Step._sizeOf_1	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.Step._sizeOf_inst	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.after.match_1	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.instDecidableEqQuestion.decEq.match_1	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.slots.match_1	
+OTHER	AUTO	LiveTurn	ALLIS.LiveTurn.step.match_1	
+OTHER	AUTO	LiveTurn	_private.LiveTurn.0.ALLIS.LiveTurn.after.match_1.splitter	
+OTHER	AUTO	LiveTurn	_private.LiveTurn.0.ALLIS.LiveTurn.slots.match_1.splitter	
+OTHER	AUTO	LiveTurn	_private.LiveTurn.0.ALLIS.LiveTurn.step.match_1.splitter	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Busy	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Busy.at	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Busy.card	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Busy.casesOn	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Busy.ctorIdx	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Busy.mk	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Busy.mk.noConfusion	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Busy.noConfusion	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Busy.noConfusionType	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Busy.processor	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Busy.rec	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Busy.recOn	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Call	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Call.allowedAfter	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Call.allowedBefore	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Call.casesOn	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Call.ctorIdx	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Call.finished	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Call.mk	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Call.mk.noConfusion	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Call.noConfusion	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Call.noConfusionType	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Call.rec	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Call.recOn	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Event	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Event.casesOn	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Event.ctorElim	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Event.ctorElimType	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Event.ctorIdx	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Event.finished	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Event.finished.elim	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Event.noConfusion	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Event.noConfusionType	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Event.ofNat	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Event.rec	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Event.recOn	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Event.unfinished	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Event.unfinished.elim	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Lane	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Lane.card	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Lane.card.elim	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Lane.casesOn	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Lane.ctorElim	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Lane.ctorElimType	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Lane.ctorIdx	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Lane.noConfusion	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Lane.noConfusionType	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Lane.ofNat	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Lane.processor	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Lane.processor.elim	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Lane.rec	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Lane.recOn	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Question	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Question.casesOn	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Question.ctorIdx	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Question.mk	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Question.mk.noConfusion	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Question.noConfusion	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Question.noConfusionType	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Question.number	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Question.owner	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Question.rec	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Question.recOn	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.State	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.State.casesOn	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.State.ctorElim	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.State.ctorElimType	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.State.ctorIdx	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.State.held	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.State.held.elim	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.State.noConfusion	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.State.noConfusionType	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.State.ofNat	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.State.open	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.State.open.elim	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.State.rec	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.State.recOn	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Step	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Step.casesOn	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Step.ctorElim	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Step.ctorElimType	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Step.ctorIdx	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Step.giveBack	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Step.giveBack.elim	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Step.giveBack.noConfusion	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Step.noConfusion	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Step.noConfusionType	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Step.rec	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Step.recOn	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Step.take	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Step.take.elim	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Step.take.noConfusion	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.Within	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.after	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.allPresent	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.asked	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.forWriter	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.instDecidableEqEvent	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.instDecidableEqLane	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.instDecidableEqQuestion	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.instDecidableEqQuestion.decEq	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.instDecidableEqState	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.join	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.lineSize	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.look	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.slots	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.step	
+OTHER	USER	LiveTurn	ALLIS.LiveTurn.usedAnswer	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.Within.eq_1	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.after.eq_1	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.after.eq_2	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.after.eq_3	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.allPresent.eq_1	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.forWriter.eq_1	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.instDecidableEqEvent._proof_1	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.instDecidableEqEvent._proof_2	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.instDecidableEqLane._proof_1	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.instDecidableEqLane._proof_2	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.instDecidableEqQuestion.decEq._proof_1	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.instDecidableEqQuestion.decEq._proof_2	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.instDecidableEqQuestion.decEq._proof_3	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.instDecidableEqState._proof_1	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.instDecidableEqState._proof_2	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.line_never_too_long._proof_1_1	propext,Quot.sound
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.slots.eq_1	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.slots.eq_2	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.step.eq_1	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.step.eq_2	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.step.eq_3	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.step.eq_4	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.step_within._proof_1_10	propext,Quot.sound
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.step_within._proof_1_11	propext,Quot.sound
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.usedAnswer.eq_1	
+THEOREM	AUTO	LiveTurn	ALLIS.LiveTurn.writer_receives_all_21._simp_1_2	propext,Quot.sound
+THEOREM	AUTO	LiveTurn	_private.LiveTurn.0.ALLIS.LiveTurn.after.match_1.eq_1	
+THEOREM	AUTO	LiveTurn	_private.LiveTurn.0.ALLIS.LiveTurn.after.match_1.eq_2	
+THEOREM	AUTO	LiveTurn	_private.LiveTurn.0.ALLIS.LiveTurn.after.match_1.eq_3	
+THEOREM	AUTO	LiveTurn	_private.LiveTurn.0.ALLIS.LiveTurn.slots.match_1.eq_1	
+THEOREM	AUTO	LiveTurn	_private.LiveTurn.0.ALLIS.LiveTurn.slots.match_1.eq_2	
+THEOREM	AUTO	LiveTurn	_private.LiveTurn.0.ALLIS.LiveTurn.step.match_1.eq_1	
+THEOREM	AUTO	LiveTurn	_private.LiveTurn.0.ALLIS.LiveTurn.step.match_1.eq_2	
+THEOREM	AUTO	LiveTurn	_private.LiveTurn.0.ALLIS.LiveTurn.step.match_1.eq_3	
+THEOREM	AUTO	LiveTurn	_private.LiveTurn.0.ALLIS.LiveTurn.step.match_1.eq_4	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Busy.mk.inj	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Busy.mk.injEq	propext
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Busy.mk.sizeOf_spec	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Call.mk.inj	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Call.mk.injEq	propext
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Call.mk.sizeOf_spec	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Event.finished.sizeOf_spec	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Event.ofNat_ctorIdx	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Event.unfinished.sizeOf_spec	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Lane.card.sizeOf_spec	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Lane.ofNat_ctorIdx	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Lane.processor.sizeOf_spec	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Question.mk.inj	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Question.mk.injEq	propext
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Question.mk.sizeOf_spec	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.State.held.sizeOf_spec	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.State.ofNat_ctorIdx	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.State.open.sizeOf_spec	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Step.giveBack.inj	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Step.giveBack.injEq	propext
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Step.giveBack.sizeOf_spec	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Step.take.inj	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Step.take.injEq	propext
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.Step.take.sizeOf_spec	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.an_unfinished_answer_holds	propext,Quot.sound
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.at_most_one_model_on_the_card	propext,Quot.sound
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.at_most_two_models_on_the_processor	propext,Quot.sound
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.first_in_line_stays_first	propext
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.hold_is_kept	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.joining_keeps_the_order	propext
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.lanes_never_overfull	propext,Quot.sound
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.line_never_too_long	propext,Quot.sound
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.missing_model_means_no_final_answer	propext,Quot.sound
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.never_asked_without_permission	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.only_the_owner_sees_the_answer	
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.permission_lost_means_no_answer	propext
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.step_within	propext,Quot.sound
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.used_answer_was_permitted_twice	propext
+THEOREM	USER	LiveTurn	ALLIS.LiveTurn.writer_receives_all_21	propext,Quot.sound

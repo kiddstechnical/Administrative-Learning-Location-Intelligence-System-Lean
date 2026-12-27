@@ -1,0 +1,16 @@
+import ALLIS
+
+#check ALLIS.AuthorizedAdoption.T12D_A_authorized_application_gating
+#check ALLIS.AuthorizedAdoption.T12D_B_invalid_authorization_fail_closed
+#check ALLIS.AuthorizedAdoption.T12D_C_empty_spool_non_application
+#check ALLIS.AuthorizedAdoption.P12C_09_terminal_totality_disproven
+#check ALLIS.AuthorizedAdoption.P12C_09_counterexample_witness
+
+#print axioms ALLIS.AuthorizedAdoption.T12D_A_authorized_application_gating
+#print axioms ALLIS.AuthorizedAdoption.T12D_B_invalid_authorization_fail_closed
+#print axioms ALLIS.AuthorizedAdoption.T12D_C_empty_spool_non_application
+#print axioms ALLIS.AuthorizedAdoption.CE001_is_valid
+#print axioms ALLIS.AuthorizedAdoption.CE001_not_terminal_completed
+#print axioms ALLIS.AuthorizedAdoption.CE001_not_terminal_rejected
+#print axioms ALLIS.AuthorizedAdoption.P12C_09_terminal_totality_disproven
+#print axioms ALLIS.AuthorizedAdoption.P12C_09_counterexample_witness

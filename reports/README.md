@@ -18,6 +18,6 @@ The October and December reports describe overlapping mathematical scopes. The O
 | Installed program identity checks | 607/607 reported |
 | Final host report | PASS · December 26, 2026, 22:35:24 UTC |
 
-The final source archive and report archive remain necessary for independent reproduction. Installed-file identity agreement does not establish complete implementation correctness, and zero project-declared axioms does not exclude standard-library axiom dependencies. The proposed H_people geometry remains outside the signed release and awaits full host qualification. The later test-fixture counts and earlier frozen target inventory do not expand the December total.
+The [imported source](../source/README.md) and [original report](../source/r0222/ALLIS-FINAL-LEAN-REPORT.md) are available for independent reproduction. Installed-file identity agreement does not establish complete implementation correctness, and zero project-declared axioms does not exclude standard-library axiom dependencies. The proposed H_people geometry remains outside the signed release and awaits full host qualification. The later test-fixture counts and earlier frozen target inventory do not expand the December total.
 
-[Start here](../README.md) · [Principal results](../theorems/README.md)
+[Start here](../README.md) · [Principal results](../theorems/README.md) · [December theorem inventory](../theorems/december-inventory.md) · [Reproduction](../reproduction/README.md)
