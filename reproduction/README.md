@@ -1,10 +1,14 @@
 # 🔁 Reproduction guide
 
-The original December proof project was imported without changing its mathematical content. Every source file matches the hash recorded in the final host report of December 26, 2026. The package pins Lean 4.34.0 and one exact Mathlib commit, whose own dependency lockfile fixes the remaining libraries. The original P12C-09 disproof remains part of the imported record.
+A rebuild confirms the files, the proofs, and the published results. Each source file has a fingerprint, and a changed file fails the check. The package also fixes the versions of Lean and its mathematics library. Lean then reads every proof from the beginning and rejects any gap. The disproof of P12C-09 stays in the set beside the proven rules.
+
+The last step compares each theorem and axiom with the published list. One difference is enough to fail the rebuild. Files, proofs, and results must all agree before the rebuild passes.
 
 ## Rebuild the proofs
 
-The rebuild requires Linux or macOS, Python 3.9 or later, git, and [elan](https://github.com/leanprover/elan), which installs Lean. The procedure downloads several gigabytes of compiled mathematics before it examines the ALLIS files.
+Rebuilding the proofs takes a suitable computer, two scripts, and some patience. The computer runs Linux or macOS with Python 3.9 or later and git. It also needs [elan](https://github.com/leanprover/elan), a small tool for installing Lean. The first script checks the main project, and the second checks the H_people proof. They end with `REPRODUCED=PASS` and `H_PEOPLE_REPRODUCED=PASS`.
+
+The first run downloads several gigabytes of compiled mathematics. A [GitHub workflow](../.github/workflows/rebuild.yml) performs the same steps on a computer supplied by GitHub. A suitable computer, two scripts, and patience are all a reader needs.
 
 ```bash
 git clone https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean
@@ -13,8 +17,6 @@ python3 reproduce.py
 cd ../r0222-h-people
 python3 check.py
 ```
-
-The script verifies each file hash, builds every proof, and records the axioms used by each result. It then compares the outcome with the published theorem list. A complete agreement ends with `REPRODUCED=PASS`. The second script checks the H_people proof and ends with `H_PEOPLE_REPRODUCED=PASS`. The same procedure is available as a [GitHub workflow](../.github/workflows/rebuild.yml), which uses a computer supplied by GitHub.
 
 ## Rebuild record
 
@@ -28,7 +30,9 @@ The script verifies each file hash, builds every proof, and records the axioms u
 | GitHub-hosted computer, [run with H_people](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52047642270) | Release 29/29 · full project 81/81 · LiveTurn 1/1 · H_people 1/1 | **PASS** |
 | Independent reviewer | Complete package | Outstanding |
 
-The second computer could not obtain the compiled Mathlib library, so the 41 files requiring Mathlib were not rebuilt there. The GitHub-hosted computer obtained the library and rebuilt all 112 files, with the same theorems and axioms as the published results. The Claude assistant helped prepare the package, wrote LiveTurn and the H_people proof, and configured the GitHub rebuild. These results demonstrate agreement on other computers rather than independent human review. An independent result should record the reviewer, computer, source hash, and final outcome.
+The rebuild record shows full agreement on two computers, partial agreement on a third, and one missing review. The owner's computer and a GitHub computer each rebuild all 112 files. Both report the same theorems and axioms. The third computer rebuilds 70 of the main 111 files because it lacks the Mathlib library. The other 41 files need the library.
+
+The missing review calls for a person outside the project to record a name, a computer, a source fingerprint, and a result. The Claude assistant helps prepare the package and writes LiveTurn and the H_people proof, so its checks are not independent. Full agreement, partial agreement, and one missing review describe the record honestly.
 
 ## Material status
 

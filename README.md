@@ -22,9 +22,9 @@
 
 # 🧭 Begin here
 
-This companion organizes the mathematical evidence for ALLIS by research question and theorem family. Its explanations begin with the purpose of each relationship before introducing specialized mathematical terminology. The primary architecture repository retains its geographic, administrative, and computational focus. The companion holds the original Lean project beside its reading guide, evidence index, and rebuild instructions.
+This companion holds the proofs behind ALLIS, a guide for reading them, and a way to check them. The proofs are original Lean files, and Lean accepts all 694 distinct stated theorems. They describe rules about identity, permission, place, and memory. The guide begins with plain questions before it turns to formal terms. Each table leads from a subject to the exact line in a file.
 
-The October report records 24 principal checks across three workstreams, including one formal disproof. The December 26 host report records 694 distinct stated theorems and 1,226 checks including generated facts, with the H_people proof included. These overlapping inventories describe different scopes and cannot be added together. DGM is halted in the final release, and whole-system proof remains unclaimed.
+The check rebuilds every proof on another computer and compares the results. A passing check covers the rules as written, while DGM stays halted and the whole system stays unproven. Proofs, a reading guide, and a repeatable check give every visitor a place to begin.
 
 | Review path | Document |
 |---|---|
@@ -52,9 +52,9 @@ flowchart TB
 
 # 📐 Three levels of mathematical review
 
-A geographic relationship requires defined spatial conditions before its application to a particular place. Formal mathematics follows a similar discipline through definitions, assumptions, and logical conclusions. A proof establishes a relationship within its stated model, rather than universal correctness across all environments. Source and runtime correspondence provide separate evidence about an operating system.
+Mathematical review works at three levels: plain meaning, formal statement, and complete proof. Plain meaning tells what a rule does and why it matters to a community. A general reader needs no mathematics to follow it. A formal statement names the exact conditions behind the rule. Those conditions work like the boundary lines on a map, because the rule holds only inside them.
 
-General readers can begin with the meaning and administrative significance of each result. Technical readers can examine its statement and assumptions through the original theorem registries. Mathematical specialists can examine the original Lean declarations, dependency versions, and rebuild procedure in this repository. A complete rebuild by an independent reviewer remains outstanding.
+A complete proof shows every step, and a specialist can rebuild it from the original files. No independent reviewer has rebuilt and examined the full set yet. Plain meaning, formal statement, and complete proof let each reader go as deep as they wish.
 
 | Level | Material |
 |---|---|

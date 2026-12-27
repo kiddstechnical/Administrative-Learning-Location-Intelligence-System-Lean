@@ -1,8 +1,8 @@
 # 🟪 Principal result index
 
-The October 3 report identifies 24 principal results across three workstreams. Each entry addresses a bounded mathematical relationship, rather than universal software correctness. Each result name links to its original Lean declaration in the imported December source. The registry links lead to the preserved October repository commit.
+The principal results cover controlled change, trusted conversation, and separate domains. Controlled change asks whether a proposal can approve itself. One rule in this family is false, and its counterexample stays in view. Trusted conversation asks who supplies a person's identity. The server does, and ordinary chat gives no power to govern or reveal SECRET information.
 
-Authorized adoption concerns permitted changes, conversational admission concerns authenticated information, and Hilbert separation concerns the limits of spatial and person-linked mathematical admission. The original DGM counterexample remains part of the mathematical record. Its disproof does not establish a current fault in the halted subsystem. The [December theorem inventory](december-inventory.md) lists the wider set of 694 stated theorems.
+Separate domains keep static maps and people records out of the modeled conversation packet. Each result links to its original line, and the [December inventory](december-inventory.md) lists all 694 stated theorems. Controlled change, trusted conversation, and separate domains account for the 24 results below.
 
 ## R1 — authorized adoption
 

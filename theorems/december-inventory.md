@@ -1,8 +1,8 @@
 # 📚 December theorem inventory
 
-This inventory lists the 694 distinct stated theorems recorded in the December 26, 2026 host report. Each entry links to its original declaration in the imported source. The axioms column names the standard Lean principles on which a result depends. Generated helper facts remain in the [published result files](../source/r0222/published) and are excluded from this list.
+The inventory gives each theorem a name, a location, and a list of principles. The name offers a first hint about the subject. The Lean statement itself holds the full meaning. The location links to the exact line in the original file. Readers can open it and see the conditions behind the result.
 
-The number of theorems does not measure the importance of any individual result. Several statements confirm recorded values, examples, or definitions, while others establish general relationships within their stated models. The theorem name provides orientation, and the linked declaration remains the authority for its meaning. A theorem does not establish that an operating program satisfies the modeled conditions.
+The principles are the standard axioms of Lean a result depends on, and some results need none. Lean's own helper facts stay in the [published result files](../source/r0222/published), outside this count of 694. Name, location, and principles help a reader find and judge each theorem.
 
 | Axioms used | Stated theorems |
 |---|---:|

@@ -1,6 +1,8 @@
 # 🧮 Imported Lean source
 
-This directory preserves the original Lean files behind the December 26, 2026 host report. The files remain unchanged, and their hashes agree with the published source lists. The release and full project overlap because the wider project contains many of the signed release files. Their theorem counts therefore cannot be added together.
+The source folder holds the signed release, the full project, and two later files. The signed release names 29 Lean files, and its manifest lists their fingerprints. The published manifest matches the one named in the final report byte for byte. The full project holds 81 files and includes many of the same proofs. Its DGM files describe a halted design and give no authority to act.
+
+The two later files are LiveTurn and HPeople. Each comes after the release, so neither belongs to its signed proofs. Signed release, full project, and later files stay apart so each keeps its own meaning.
 
 | Material | Contents |
 |---|---|
@@ -13,8 +15,11 @@ This directory preserves the original Lean files behind the December 26, 2026 ho
 | [Rebuild script](r0222/reproduce.py) | Verifies hashes, rebuilds the proofs, and compares the results |
 | [Signed release manifest](r0222-signed-manifest) | 32 file hashes, with the three project configuration files |
 
-The signed manifest was reconstructed from the 32 release files rather than copied from the operating computer. Its SHA-256 is `07061f902e96edbca9f90a31786dfaf4e93ca0a6ec6afabc28a4e50c1764e549`, which equals the formal manifest hash in the final report. The equal hash shows the two files match byte for byte. The separate owner approvals and launch archive are not included.
+| Fingerprint | SHA-256 |
+|---|---|
+| Signed release manifest, rebuilt from the 32 release files | `07061f902e96edbca9f90a31786dfaf4e93ca0a6ec6afabc28a4e50c1764e549` |
+| H384 source, the same as in the October adoption record | `0a18db8bd8cac6aefb4064acd5d0e27f76cdb3eadaf0feb58396cf343990c9e4` |
 
-The adopted H384 source has the SHA-256 `0a18db8bd8cac6aefb4064acd5d0e27f76cdb3eadaf0feb58396cf343990c9e4`, which agrees with the October adoption record. The H_people proof has its own folder because it comes after the signed release. DGM proof files describe a halted subsystem and grant no operating authority. `SYSTEM_PROVEN=NO` remains the controlling boundary.
+The owner approvals and launch archive are not published. **Controlling boundary:** `SYSTEM_PROVEN=NO`.
 
 [Reproduction](../reproduction/README.md) · [Theorem inventory](../theorems/december-inventory.md) · [Start here](../README.md)
