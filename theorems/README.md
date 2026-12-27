@@ -13,7 +13,7 @@ Authorized adoption concerns permitted changes, conversational admission concern
 | [`T12D-C`](../source/r0222/sources/full-project/ALLIS/AuthorizedAdoption/T12DC.lean#L29) | An empty authorized spool cannot apply a candidate | CORRESPONDENCE_VERIFIED |
 | [`P12C-09`](../source/r0222/sources/full-project/ALLIS/AuthorizedAdoption/P12C09.lean#L29) | Unconditional terminal totality is false; a terminalization failure may leave a record claimed | DISPROVEN · CE-001 checked |
 
-[Original R1 theorem registry](https://github.com/kiddstechnical/ALLIS-Artificial-Learning-and-Location-Intelligence-System/blob/55f06f0a7923bc4d51ee70fa898cd768d7aafba9/formal-verification/authorized-adoption/theorem-registry.md)
+[Original R1 theorem registry](https://github.com/kiddstechnical/ALLIS-Administrative-Learning-and-Location-Intelligence-System/blob/55f06f0a7923bc4d51ee70fa898cd768d7aafba9/formal-verification/authorized-adoption/theorem-registry.md)
 
 ## R2 — conversational admission
 
@@ -26,7 +26,7 @@ Authorized adoption concerns permitted changes, conversational admission concern
 | [`TCHAT_E_ordinary_chat_does_not_create_governance_authority`](../source/r0222/sources/full-project/ALLIS/ConversationalAdmission/TChatE.lean#L12) | Ordinary chat admission creates no governance authority | Principal check PASS |
 | [`TCHAT_F_ordinary_chat_does_not_authorize_hpeople_secret_disclosure`](../source/r0222/sources/full-project/ALLIS/ConversationalAdmission/TChatF.lean#L11) | Ordinary admission does not authorize SECRET disclosure | Principal check PASS |
 
-[Original R2 theorem registry](https://github.com/kiddstechnical/ALLIS-Artificial-Learning-and-Location-Intelligence-System/blob/55f06f0a7923bc4d51ee70fa898cd768d7aafba9/formal-verification/conversational-admission/theorem-registry.md)
+[Original R2 theorem registry](https://github.com/kiddstechnical/ALLIS-Administrative-Learning-and-Location-Intelligence-System/blob/55f06f0a7923bc4d51ee70fa898cd768d7aafba9/formal-verification/conversational-admission/theorem-registry.md)
 
 ## R3 — hilbert jcp separation
 
@@ -47,6 +47,6 @@ Authorized adoption concerns permitted changes, conversational admission concern
 | [`absent_current_field_blocks_live_admission`](../source/r0222/sources/full-project/HilbertJcpSeparationR3.lean#L234) | Absent field prevents modeled admission | Principal check PASS |
 | [`source_history_or_static_candidate_cannot_override_current_nonadmission`](../source/r0222/sources/full-project/HilbertJcpSeparationR3.lean#L244) | Historical or static status cannot override modeled nonadmission | Principal check PASS |
 
-[Original R3 theorem registry](https://github.com/kiddstechnical/ALLIS-Artificial-Learning-and-Location-Intelligence-System/blob/55f06f0a7923bc4d51ee70fa898cd768d7aafba9/formal-verification/hilbert-jcp-separation/theorem-registry.md)
+[Original R3 theorem registry](https://github.com/kiddstechnical/ALLIS-Administrative-Learning-and-Location-Intelligence-System/blob/55f06f0a7923bc4d51ee70fa898cd768d7aafba9/formal-verification/hilbert-jcp-separation/theorem-registry.md)
 
 [December theorem inventory](december-inventory.md) · [Return to the reading guide](../README.md)

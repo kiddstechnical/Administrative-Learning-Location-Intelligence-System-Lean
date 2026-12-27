@@ -33,7 +33,7 @@ The October report records 24 principal checks across three workstreams, includi
 | 📚 Find an individual theorem | [December theorem inventory](theorems/december-inventory.md) |
 | 🧮 Read the original Lean files | [Imported source](source/README.md) |
 | 🔁 Reproduce the original mathematics | [Reproduction guide](reproduction/README.md) |
-| 🌐 Understand ALLIS | [Primary architecture repository](https://github.com/kiddstechnical/ALLIS-Artificial-Learning-and-Location-Intelligence-System) |
+| 🌐 Understand ALLIS | [Primary architecture repository](https://github.com/kiddstechnical/ALLIS-Administrative-Learning-and-Location-Intelligence-System) |
 
 ```mermaid
 flowchart TB
