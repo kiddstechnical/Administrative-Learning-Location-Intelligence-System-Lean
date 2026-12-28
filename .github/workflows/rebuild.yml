@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["source/r0222/**", "source/r0222-h-people/**", ".github/workflows/rebuild.yml"]
+    paths: ["source/r0222/**", "source/r0222-h-people/**", "source/r0227-memory-path/**", ".github/workflows/rebuild.yml"]
 permissions:
   contents: read
 jobs:
@@ -26,6 +26,9 @@ jobs:
       - name: Rebuild the H_people proof and compare with the published results
         working-directory: source/r0222-h-people
         run: python3 -u check.py
+      - name: Rebuild the memory path proof and compare with the published results
+        working-directory: source/r0227-memory-path
+        run: python3 -u check.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -35,3 +38,5 @@ jobs:
             source/r0222/rebuild-*/*/theorems.tsv
             source/r0222-h-people/rebuild-*/build.log
             source/r0222-h-people/rebuild-*/theorems.tsv
+            source/r0227-memory-path/rebuild-*/build.log
+            source/r0227-memory-path/rebuild-*/theorems.tsv

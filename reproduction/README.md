@@ -6,15 +6,17 @@ The last step compares each theorem and axiom with the published list. One diffe
 
 ## Rebuild the proofs
 
-Rebuilding the proofs takes a suitable computer, two scripts, and some patience. The computer runs Linux or macOS with Python 3.9 or later and git. It also needs [elan](https://github.com/leanprover/elan), a small tool for installing Lean. The first script checks the main project, and the second checks the H_people proof. They end with `REPRODUCED=PASS` and `H_PEOPLE_REPRODUCED=PASS`.
+Rebuilding the proofs takes a suitable computer, three scripts, and some patience. The computer runs Linux or macOS with Python 3.9 or later and git. It also needs [elan](https://github.com/leanprover/elan), a small tool for installing Lean. The scripts check the main project, the H_people proof, and the memory path proof in turn. They end with `REPRODUCED=PASS`, `H_PEOPLE_REPRODUCED=PASS`, and `MEMORY_PATH_REPRODUCED=PASS`.
 
-The first run downloads several gigabytes of compiled mathematics. A [GitHub workflow](../.github/workflows/rebuild.yml) performs the same steps on a computer supplied by GitHub. A suitable computer, two scripts, and patience are all a reader needs.
+The first run downloads several gigabytes of compiled mathematics. A [GitHub workflow](../.github/workflows/rebuild.yml) performs the same steps on a computer supplied by GitHub. A suitable computer, three scripts, and patience are all a reader needs.
 
 ```bash
 git clone https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean
 cd Administrative-Learning-Location-Intelligence-System-Lean/source/r0222
 python3 reproduce.py
 cd ../r0222-h-people
+python3 check.py
+cd ../r0227-memory-path
 python3 check.py
 ```
 
@@ -28,11 +30,12 @@ python3 check.py
 | GitHub-hosted computer, [December 26, 2026 run](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52038667578) | Release 29/29 · full project 81/81 · LiveTurn 1/1 | **PASS** |
 | Owner's computer, final host report with H_people | Release 29/29 · full project 81/81 · LiveTurn 1/1 · H_people 1/1 | PASS |
 | GitHub-hosted computer, [run with H_people](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52047642270) | Release 29/29 · full project 81/81 · LiveTurn 1/1 · H_people 1/1 | **PASS** |
+| Second computer, operated by the Claude assistant | Memory path 1/1 | PASS within this scope |
 | Independent reviewer | Complete package | Outstanding |
 
-The rebuild record shows full agreement on two computers, partial agreement on a third, and one missing review. The owner's computer and a GitHub computer each rebuild all 112 files. Both report the same theorems and axioms. The third computer rebuilds 70 of the main 111 files because it lacks the Mathlib library. The other 41 files need the library.
+The rebuild record shows full agreement on two computers, partial agreement on a third, and one missing review. The owner's computer and a GitHub computer each rebuild the 112 files of the first four sets. Both report the same theorems and axioms. The third computer rebuilds 70 of the main 111 files because it lacks the Mathlib library. The other 41 files need the library.
 
-The missing review calls for a person outside the project to record a name, a computer, a source fingerprint, and a result. The Claude assistant helps prepare the package and writes LiveTurn and the H_people proof, so its checks are not independent. Full agreement, partial agreement, and one missing review describe the record honestly.
+The missing review calls for a person outside the project to record a name, a computer, a source fingerprint, and a result. The Claude assistant helps prepare the package and writes LiveTurn, the H_people proof, and the memory path proof, so its checks are not independent. Full agreement, partial agreement, and one missing review describe the record honestly.
 
 ## Material status
 
@@ -42,7 +45,7 @@ The missing review calls for a person outside the project to record a name, a co
 | Dependency versions | Pinned · [libraries.json](../source/r0222/libraries.json) |
 | Final December reports | Imported · [667 theorems](../source/r0222/ALLIS-FINAL-LEAN-REPORT.md) · [694 theorems](../source/r0222-h-people/ALLIS-FINAL-LEAN-REPORT.md) |
 | Signed proof manifest | Imported · hash matches the final report |
-| Declaration-level theorem inventory | Published · [694 stated theorems](../theorems/december-inventory.md) |
+| Declaration-level theorem inventory | Published · [729 stated theorems](../theorems/december-inventory.md) |
 | Sensitive material scan | Complete · no passwords, keys, or personal file paths found in the Lean files |
 | Launch archive and signed approvals | Not published |
 | Independent human review | Outstanding |

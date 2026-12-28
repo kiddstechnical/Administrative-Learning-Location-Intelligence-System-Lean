@@ -1,0 +1,644 @@
+kind	origin	module	name	axioms
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Action._sizeOf_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Action._sizeOf_inst	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Entry._sizeOf_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Entry._sizeOf_inst	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Entry.mk._flat_ctor	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Fresh.mk._flat_ctor	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Good.mk._flat_ctor	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.OState._sizeOf_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.OState._sizeOf_inst	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Offer._sizeOf_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Offer._sizeOf_inst	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Offer.mk._flat_ctor	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Payload._sizeOf_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Payload._sizeOf_inst	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Payload.mk._flat_ctor	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Pending._sizeOf_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Pending._sizeOf_inst	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Pending.mk._flat_ctor	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Record._sizeOf_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Record._sizeOf_inst	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Record.mk._flat_ctor	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Sig._sizeOf_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Sig._sizeOf_inst	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Sig.mk._flat_ctor	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Use._sizeOf_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Use._sizeOf_inst	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.Use.mk._flat_ctor	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.World._sizeOf_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.World._sizeOf_inst	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.World.delivered._default	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.World.everKeys._default	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.World.handed._default	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.World.keys._default	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.World.log._default	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.World.mk._flat_ctor	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.World.now._default	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.World.off._default	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.World.offers._default	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.World.ownerOff._default	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.World.pending._default	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.World.sessions._default	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.World.store._default	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.World.typed._default	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.delete_works.match_1_25	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.deleted_is_not_used.match_1_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqEntry.decEq.match_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqOffer.decEq.match_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqPayload.decEq.match_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqPending.decEq.match_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqRecord.decEq.match_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqSig.decEq.match_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqUse.decEq.match_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqWorld.decEq.match_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.instReprOState.repr.match_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.live.match_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.step.match_1	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.step.match_3	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.step.match_5	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.step.match_7	
+OTHER	AUTO	MemoryPath	ALLIS.MemoryPath.step.match_9	
+OTHER	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_1.splitter	
+OTHER	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_3.splitter	
+OTHER	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_5.splitter	
+OTHER	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_7.splitter	
+OTHER	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.splitter	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.addKey	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.addKey.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.addKey.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.casesOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.close	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.close.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.close.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.ctorElim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.ctorElimType	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.ctorIdx	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.decline	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.decline.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.decline.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.delete	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.delete.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.delete.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.deleteAll	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.deleteAll.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.deleteAll.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.dropKey	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.dropKey.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.dropKey.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.finish	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.finish.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.finish.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.giveUp	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.giveUp.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.giveUp.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.handOver	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.handOver.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.handOver.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.keepCheck	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.keepCheck.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.keepCheck.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.keepWrite	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.keepWrite.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.keepWrite.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.noConfusionType	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.offer	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.offer.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.offer.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.ownerSwitch	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.ownerSwitch.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.ownerSwitch.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.rec	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.recOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.restart	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.restart.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.signIn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.signIn.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.signIn.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.signOut	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.signOut.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.signOut.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.submitCheck	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.submitCheck.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.submitCheck.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.submitCommit	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.submitCommit.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.submitCommit.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.switchOff	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.switchOff.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.switchOff.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.switchOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.switchOn.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.switchOn.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.switchSettle	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.switchSettle.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.switchSettle.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.tick	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.tick.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.tick.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.write	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.write.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Action.write.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Any	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Entry	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Entry.casesOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Entry.ctorIdx	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Entry.mk	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Entry.mk.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Entry.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Entry.noConfusionType	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Entry.payload	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Entry.rec	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Entry.recOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Entry.sig	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Fresh	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Fresh.casesOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Fresh.mk	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Fresh.rec	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Fresh.recOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Gone	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Good	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Good.casesOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Good.mk	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Good.rec	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Good.recOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.NotAgain	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.NotOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.OState	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.OState.casesOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.OState.ctorElim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.OState.ctorElimType	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.OState.ctorIdx	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.OState.declined	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.OState.declined.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.OState.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.OState.noConfusionType	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.OState.ofNat	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.OState.rec	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.OState.recOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.OState.released	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.OState.released.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.OState.waiting	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.OState.waiting.elim	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Off	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Offer	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Offer.casesOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Offer.checked	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Offer.ctorIdx	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Offer.ends	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Offer.handed	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Offer.mk	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Offer.mk.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Offer.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Offer.noConfusionType	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Offer.payload	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Offer.rec	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Offer.recOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Offer.rows	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Offer.session	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Offer.state	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Path	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Path.below	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Path.below.casesOn	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Path.below.next	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Path.below.rec	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Path.below.refl	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Path.casesOn	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Path.next	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Path.rec	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Path.recOn	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Path.refl	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Payload	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Payload.casesOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Payload.ctorIdx	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Payload.mk	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Payload.mk.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Payload.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Payload.noConfusionType	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Payload.perm	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Payload.person	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Payload.question	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Payload.rec	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Payload.recOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Payload.refs	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Payload.req	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Pending	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Pending.casesOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Pending.ctorIdx	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Pending.mk	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Pending.mk.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Pending.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Pending.noConfusionType	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Pending.person	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Pending.rec	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Pending.recOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Pending.ref	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Pending.text	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Record	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Record.casesOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Record.ctorIdx	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Record.expires	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Record.keep	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Record.mk	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Record.mk.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Record.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Record.noConfusionType	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Record.owner	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Record.rec	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Record.recOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Record.ref	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Record.savedAt	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Record.text	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Sig	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Sig.casesOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Sig.ctorIdx	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Sig.key	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Sig.mk	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Sig.mk.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Sig.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Sig.noConfusionType	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Sig.payload	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Sig.rec	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Sig.recOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Use	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Use.casesOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Use.ctorIdx	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Use.mk	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Use.mk.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Use.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Use.noConfusionType	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Use.payload	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Use.rec	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Use.recOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.Use.rows	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.add	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.allowed	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.casesOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.ctorIdx	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.delivered	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.everKeys	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.fetch	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.handed	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.has	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.keys	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.log	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.mk	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.mk.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.noConfusion	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.noConfusionType	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.now	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.off	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.offer?	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.offers	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.ownerOff	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.pending	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.rec	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.recOn	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.sessions	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.store	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.typed	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.usable	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.World.who	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.buildLane	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.change	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instDecidableEqEntry	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instDecidableEqEntry.decEq	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instDecidableEqOState	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instDecidableEqOffer	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instDecidableEqOffer.decEq	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instDecidableEqPayload	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instDecidableEqPayload.decEq	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instDecidableEqPending	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instDecidableEqPending.decEq	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instDecidableEqRecord	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instDecidableEqRecord.decEq	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instDecidableEqSig	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instDecidableEqSig.decEq	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instDecidableEqUse	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instDecidableEqUse.decEq	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instDecidableEqWorld	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instDecidableEqWorld.decEq	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instReprEntry	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instReprEntry.repr	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instReprOState	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instReprOState.repr	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instReprOffer	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instReprOffer.repr	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instReprPayload	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instReprPayload.repr	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instReprPending	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instReprPending.repr	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instReprRecord	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instReprRecord.repr	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instReprSig	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instReprSig.repr	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instReprUse	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instReprUse.repr	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instReprWorld	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.instReprWorld.repr	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.live	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.ofP	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.pendOf	
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.step	propext
+OTHER	USER	MemoryPath	ALLIS.MemoryPath.usesOf	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.World.allowed.eq_1	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.World.fetch.eq_1	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.answer_leaves_only_if_still_allowed._simp_1_27	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.answer_leaves_only_if_still_allowed._simp_1_28	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.approval_needs_own_session._simp_1_26	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.approval_needs_own_session._simp_1_27	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.approval_needs_own_session._simp_1_28	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.buildLane.eq_1	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.change.eq_1	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.fetch_mem._simp_1_2	propext,Quot.sound
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.gone_stays_gone._simp_1_26	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.good_step._simp_1_27	propext,Quot.sound
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.good_step._simp_1_28	propext,Quot.sound
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.good_step._simp_1_29	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.good_step._simp_1_31	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.good_step._simp_1_32	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.good_step._simp_1_34	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.good_step._simp_1_35	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.good_step._simp_1_36	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.good_step._simp_1_37	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqEntry.decEq._proof_1	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqEntry.decEq._proof_2	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqEntry.decEq._proof_3	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqOState._proof_1	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqOState._proof_2	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqOffer.decEq._proof_1	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqOffer.decEq._proof_2	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqOffer.decEq._proof_3	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqOffer.decEq._proof_4	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqOffer.decEq._proof_5	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqOffer.decEq._proof_6	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqOffer.decEq._proof_7	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqOffer.decEq._proof_8	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqPayload.decEq._proof_1	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqPayload.decEq._proof_2	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqPayload.decEq._proof_3	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqPayload.decEq._proof_4	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqPayload.decEq._proof_5	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqPayload.decEq._proof_6	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqPending.decEq._proof_1	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqPending.decEq._proof_2	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqPending.decEq._proof_3	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqPending.decEq._proof_4	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqRecord.decEq._proof_1	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqRecord.decEq._proof_2	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqRecord.decEq._proof_3	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqRecord.decEq._proof_4	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqRecord.decEq._proof_5	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqRecord.decEq._proof_6	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqRecord.decEq._proof_7	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqSig.decEq._proof_1	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqSig.decEq._proof_2	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqSig.decEq._proof_3	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqUse.decEq._proof_1	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqUse.decEq._proof_2	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqUse.decEq._proof_3	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqWorld.decEq._proof_1	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqWorld.decEq._proof_10	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqWorld.decEq._proof_11	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqWorld.decEq._proof_12	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqWorld.decEq._proof_13	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqWorld.decEq._proof_14	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqWorld.decEq._proof_2	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqWorld.decEq._proof_3	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqWorld.decEq._proof_4	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqWorld.decEq._proof_5	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqWorld.decEq._proof_6	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqWorld.decEq._proof_7	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqWorld.decEq._proof_8	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.instDecidableEqWorld.decEq._proof_9	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.lane_is_own._simp_1_2	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.lane_is_own._simp_1_3	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.lane_is_own._simp_1_4	propext,Quot.sound
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.mem_change._simp_1_2	propext,Quot.sound
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.nodup_map_eq._simp_1_1	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.nodup_map_eq._simp_1_2	propext,Quot.sound
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.nodup_map_eq._simp_1_3	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.nodup_map_eq._simp_1_4	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.ofP.eq_1	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.off_step._simp_1_25	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.off_step._simp_1_27	propext,Quot.sound
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.off_step._simp_1_32	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.pendOf.eq_1	
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.same_offer._simp_1_1	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.same_offer._simp_1_2	propext,Quot.sound
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.same_offer._simp_1_3	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.same_offer._simp_1_4	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.saved_only_for_its_author._simp_1_26	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_1	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_10	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_11	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_12	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_13	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_14	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_15	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_16	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_17	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_18	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_19	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_2	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_20	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_21	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_22	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_23	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_3	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_4	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_5	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_6	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_7	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_8	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.step.eq_9	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.turning_off_works._simp_1_25	propext,Quot.sound
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.typed_by_signed_in_person._simp_1_26	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.usable_own._simp_1_1	propext
+THEOREM	AUTO	MemoryPath	ALLIS.MemoryPath.usesOf.eq_1	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_1.eq_1	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_1.eq_2	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_3.eq_1	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_3.eq_2	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_5.eq_1	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_5.eq_2	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_7.eq_1	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_7.eq_2	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_1	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_10	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_11	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_12	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_13	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_14	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_15	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_16	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_17	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_18	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_19	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_2	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_20	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_21	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_22	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_23	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_3	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_4	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_5	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_6	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_7	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_8	
+THEOREM	AUTO	MemoryPath	_private.MemoryPath.0.ALLIS.MemoryPath.step.match_9.eq_9	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.addKey.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.addKey.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.addKey.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.close.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.close.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.close.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.decline.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.decline.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.decline.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.delete.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.delete.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.delete.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.deleteAll.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.deleteAll.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.deleteAll.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.dropKey.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.dropKey.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.dropKey.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.finish.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.finish.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.finish.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.giveUp.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.giveUp.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.giveUp.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.handOver.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.handOver.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.handOver.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.keepCheck.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.keepCheck.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.keepCheck.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.keepWrite.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.keepWrite.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.keepWrite.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.offer.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.offer.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.offer.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.ownerSwitch.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.ownerSwitch.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.ownerSwitch.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.restart.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.signIn.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.signIn.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.signIn.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.signOut.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.signOut.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.signOut.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.submitCheck.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.submitCheck.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.submitCheck.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.submitCommit.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.submitCommit.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.submitCommit.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.switchOff.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.switchOff.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.switchOff.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.switchOn.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.switchOn.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.switchOn.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.switchSettle.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.switchSettle.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.switchSettle.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.tick.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.tick.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.tick.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.write.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.write.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Action.write.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Entry.mk.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Entry.mk.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Entry.mk.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Fresh.delivered	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Fresh.handed	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Fresh.keys	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Fresh.log	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Fresh.offers	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Fresh.pending	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Fresh.typed	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Good.chk	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Good.deliv	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Good.handOwn	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Good.handPerm	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Good.keysEver	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Good.logPerm	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Good.logReq	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Good.logSig	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Good.notYet	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Good.own	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Good.perms	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Good.refs	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Good.rel	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Good.yet	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.OState.declined.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.OState.ofNat_ctorIdx	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.OState.released.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.OState.waiting.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Offer.mk.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Offer.mk.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Offer.mk.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Path.brecOn	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Payload.mk.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Payload.mk.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Payload.mk.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Pending.mk.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Pending.mk.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Pending.mk.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Record.mk.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Record.mk.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Record.mk.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Sig.mk.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Sig.mk.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Sig.mk.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Use.mk.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Use.mk.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.Use.mk.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.World.mk.inj	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.World.mk.injEq	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.World.mk.sizeOf_spec	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.allowed_on	propext,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.answer_leaves_only_if_still_allowed	propext,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.approval_needs_own_session	propext,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.change_perms	propext,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.delete_all_works	propext,Classical.choice,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.delete_leaves_others	propext,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.delete_works	propext,Classical.choice,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.deleted_is_not_used	propext,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.delivered_was_handed	propext,Classical.choice,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.fetch_mem	propext,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.gone_stays_gone	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.good_fresh	propext,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.good_less	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.good_path	propext,Classical.choice,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.good_state	
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.good_step	propext,Classical.choice,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.lane_is_own	propext,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.mem_add	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.mem_change	propext,Classical.choice,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.models_get_only_own_memories	propext,Classical.choice,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.models_get_only_signed_memories	propext,Classical.choice,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.nodup_filter	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.nodup_map_eq	propext,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.off_means_off	propext,Classical.choice,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.off_step	propext,Classical.choice,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.offer_mem	propext,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.one_use_each	propext,Classical.choice,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.prompt_on_its_way_can_land	propext,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.same_offer	propext,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.saved_only_for_its_author	propext,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.turning_off_works	propext,Classical.choice,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.typed_by_signed_in_person	propext,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.usable_own	propext,Quot.sound
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.usable_sub	propext
+THEOREM	USER	MemoryPath	ALLIS.MemoryPath.who_mem	propext,Quot.sound

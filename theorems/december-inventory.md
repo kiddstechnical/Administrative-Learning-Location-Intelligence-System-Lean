@@ -2,15 +2,15 @@
 
 The inventory gives each theorem a name, a location, and a list of principles. The name offers a first hint about the subject. The Lean statement itself holds the full meaning. The location links to the exact line in the original file. Readers can open it and see the conditions behind the result.
 
-The principles are the standard axioms of Lean a result depends on, and some results need none. Lean's own helper facts stay in the [published result files](../source/r0222/published), outside this count of 694. Name, location, and principles help a reader find and judge each theorem.
+The principles are the standard axioms of Lean a result depends on, and some results need none. Lean's own helper facts stay in the [published result files](../source/r0222/published), outside this count of 729. Name, location, and principles help a reader find and judge each theorem.
 
 | Axioms used | Stated theorems |
 |---|---:|
-| `propext` | 298 |
-| `Classical.choice`, `Quot.sound`, `propext` | 220 |
-| none | 124 |
-| `Quot.sound`, `propext` | 52 |
-| **Total** | **694** |
+| `propext` | 302 |
+| `Classical.choice`, `Quot.sound`, `propext` | 232 |
+| none | 126 |
+| `Quot.sound`, `propext` | 69 |
+| **Total** | **729** |
 
 | Theorem family | Modules | Stated theorems |
 |---|---:|---:|
@@ -22,6 +22,7 @@ The principles are the standard axioms of Lean a result depends on, and some res
 | Computational and cognitive models | 12 | 171 |
 | How one question is answered | 1 | 15 |
 | H_people | 1 | 27 |
+| Memory path | 1 | 35 |
 | Supporting mathematical models | 19 | 231 |
 
 ## Release: authorized adoption
@@ -1060,5 +1061,47 @@ The principles are the standard axioms of Lean a result depends on, and some res
 | `ALLIS.HPeople.others_saving_does_not_change_your_read` | [229](../source/r0222-h-people/HPeople.lean#L229) | Classical.choice, Quot.sound, propext |
 | `ALLIS.HPeople.others_forgetting_does_not_change_your_read` | [234](../source/r0222-h-people/HPeople.lean#L234) | Classical.choice, Quot.sound, propext |
 | `ALLIS.HPeople.reading_is_not_model_packet_admission` | [239](../source/r0222-h-people/HPeople.lean#L239) | Classical.choice, Quot.sound, propext |
+
+## Memory path
+
+### `MemoryPath`
+
+| Theorem | Line | Axioms used |
+|---|---:|---|
+| `ALLIS.MemoryPath.who_mem` | [240](../source/r0227-memory-path/MemoryPath.lean#L240) | Quot.sound, propext |
+| `ALLIS.MemoryPath.allowed_on` | [243](../source/r0227-memory-path/MemoryPath.lean#L243) | Quot.sound, propext |
+| `ALLIS.MemoryPath.usable_own` | [246](../source/r0227-memory-path/MemoryPath.lean#L246) | Quot.sound, propext |
+| `ALLIS.MemoryPath.usable_sub` | [252](../source/r0227-memory-path/MemoryPath.lean#L252) | propext |
+| `ALLIS.MemoryPath.fetch_mem` | [256](../source/r0227-memory-path/MemoryPath.lean#L256) | Quot.sound, propext |
+| `ALLIS.MemoryPath.offer_mem` | [262](../source/r0227-memory-path/MemoryPath.lean#L262) | Quot.sound, propext |
+| `ALLIS.MemoryPath.mem_change` | [268](../source/r0227-memory-path/MemoryPath.lean#L268) | Classical.choice, Quot.sound, propext |
+| `ALLIS.MemoryPath.change_perms` | [277](../source/r0227-memory-path/MemoryPath.lean#L277) | Quot.sound, propext |
+| `ALLIS.MemoryPath.same_offer` | [285](../source/r0227-memory-path/MemoryPath.lean#L285) | Quot.sound, propext |
+| `ALLIS.MemoryPath.good_fresh` | [315](../source/r0227-memory-path/MemoryPath.lean#L315) | Quot.sound, propext |
+| `ALLIS.MemoryPath.good_less` | [319](../source/r0227-memory-path/MemoryPath.lean#L319) | none |
+| `ALLIS.MemoryPath.nodup_filter` | [334](../source/r0227-memory-path/MemoryPath.lean#L334) | propext |
+| `ALLIS.MemoryPath.good_state` | [339](../source/r0227-memory-path/MemoryPath.lean#L339) | none |
+| `ALLIS.MemoryPath.good_step` | [363](../source/r0227-memory-path/MemoryPath.lean#L363) | Classical.choice, Quot.sound, propext |
+| `ALLIS.MemoryPath.good_path` | [609](../source/r0227-memory-path/MemoryPath.lean#L609) | Classical.choice, Quot.sound, propext |
+| `ALLIS.MemoryPath.models_get_only_own_memories` | [617](../source/r0227-memory-path/MemoryPath.lean#L617) | Classical.choice, Quot.sound, propext |
+| `ALLIS.MemoryPath.approval_needs_own_session` | [622](../source/r0227-memory-path/MemoryPath.lean#L622) | Quot.sound, propext |
+| `ALLIS.MemoryPath.lane_is_own` | [640](../source/r0227-memory-path/MemoryPath.lean#L640) | Quot.sound, propext |
+| `ALLIS.MemoryPath.models_get_only_signed_memories` | [649](../source/r0227-memory-path/MemoryPath.lean#L649) | Classical.choice, Quot.sound, propext |
+| `ALLIS.MemoryPath.nodup_map_eq` | [658](../source/r0227-memory-path/MemoryPath.lean#L658) | Quot.sound, propext |
+| `ALLIS.MemoryPath.one_use_each` | [670](../source/r0227-memory-path/MemoryPath.lean#L670) | Classical.choice, Quot.sound, propext |
+| `ALLIS.MemoryPath.answer_leaves_only_if_still_allowed` | [684](../source/r0227-memory-path/MemoryPath.lean#L684) | Quot.sound, propext |
+| `ALLIS.MemoryPath.delivered_was_handed` | [700](../source/r0227-memory-path/MemoryPath.lean#L700) | Classical.choice, Quot.sound, propext |
+| `ALLIS.MemoryPath.turning_off_works` | [713](../source/r0227-memory-path/MemoryPath.lean#L713) | Classical.choice, Quot.sound, propext |
+| `ALLIS.MemoryPath.off_step` | [734](../source/r0227-memory-path/MemoryPath.lean#L734) | Classical.choice, Quot.sound, propext |
+| `ALLIS.MemoryPath.off_means_off` | [862](../source/r0227-memory-path/MemoryPath.lean#L862) | Classical.choice, Quot.sound, propext |
+| `ALLIS.MemoryPath.prompt_on_its_way_can_land` | [874](../source/r0227-memory-path/MemoryPath.lean#L874) | Quot.sound, propext |
+| `ALLIS.MemoryPath.mem_add` | [879](../source/r0227-memory-path/MemoryPath.lean#L879) | propext |
+| `ALLIS.MemoryPath.typed_by_signed_in_person` | [887](../source/r0227-memory-path/MemoryPath.lean#L887) | Quot.sound, propext |
+| `ALLIS.MemoryPath.saved_only_for_its_author` | [911](../source/r0227-memory-path/MemoryPath.lean#L911) | Quot.sound, propext |
+| `ALLIS.MemoryPath.delete_works` | [976](../source/r0227-memory-path/MemoryPath.lean#L976) | Classical.choice, Quot.sound, propext |
+| `ALLIS.MemoryPath.delete_all_works` | [983](../source/r0227-memory-path/MemoryPath.lean#L983) | Classical.choice, Quot.sound, propext |
+| `ALLIS.MemoryPath.delete_leaves_others` | [991](../source/r0227-memory-path/MemoryPath.lean#L991) | Quot.sound, propext |
+| `ALLIS.MemoryPath.gone_stays_gone` | [1001](../source/r0227-memory-path/MemoryPath.lean#L1001) | propext |
+| `ALLIS.MemoryPath.deleted_is_not_used` | [1054](../source/r0227-memory-path/MemoryPath.lean#L1054) | Quot.sound, propext |
 
 [Principal results](README.md) · [Reproduction](../reproduction/README.md) · [Start here](../README.md)

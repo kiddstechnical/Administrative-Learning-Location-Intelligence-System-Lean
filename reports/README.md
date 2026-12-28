@@ -1,6 +1,6 @@
 # 📊 Report inventory
 
-The reports count different sets of proofs, separate rules from programs, and leave some questions open. The December report covers the signed release, the full project, LiveTurn, and H_people. Many theorems appear in more than one set, so the distinct total is 694 and not the sum. A theorem supports a rule, while a matching fingerprint supports a program file. One of the 24 October results is a counterexample, which proves a broad promise false.
+The reports count different sets of proofs, separate rules from programs, and leave some questions open. The December report covers the signed release, the full project, LiveTurn, H_people, and the memory path. Many theorems appear in more than one set, so the distinct total is 729 and not the sum. A theorem supports a rule, while a matching fingerprint supports a program file. One of the 24 October results is a counterexample, which proves a broad promise false.
 
 Zero axioms of its own means the project adds no unproven assumptions to Lean. Many results still rely on Lean's standard principles, and an independent review remains open. Different sets, separate evidence, and open questions explain how to read the numbers below.
 
@@ -14,14 +14,15 @@ Zero axioms of its own means the project adds no unproven assumptions to Lean. M
 | Full project stated theorems | 647 |
 | Supplemental LiveTurn stated theorems | 15 |
 | H_people stated theorems | 27 |
-| Distinct stated theorems | **694** |
-| Including generated facts | 1,226 |
+| Memory path stated theorems | 35 |
+| Distinct stated theorems | **729** |
+| Including generated facts | 1,378 |
 | Uses of `sorry` | 0 |
 | ALLIS-declared axioms | 0 |
-| Installed program identity checks | 607/607 reported |
+| Installed program identity checks, release R0222 | 607/607 reported |
 | Final host report, 667 theorems | PASS · December 26, 2026, 22:35:24 UTC |
 | Final host report with H_people, 694 theorems | PASS · December 27, 2026, 02:54:21 UTC |
 
-Sources: [Lean files](../source/README.md) · [Report with 667 theorems](../source/r0222/ALLIS-FINAL-LEAN-REPORT.md) · [Report with 694 theorems](../source/r0222-h-people/ALLIS-FINAL-LEAN-REPORT.md) · [H_people proof](../source/r0222-h-people/README.md)
+Sources: [Lean files](../source/README.md) · [Report with 667 theorems](../source/r0222/ALLIS-FINAL-LEAN-REPORT.md) · [Report with 694 theorems](../source/r0222-h-people/ALLIS-FINAL-LEAN-REPORT.md) · [H_people proof](../source/r0222-h-people/README.md) · [Memory path proof](../source/r0227-memory-path/README.md)
 
 [Start here](../README.md) · [Principal results](../theorems/README.md) · [December theorem inventory](../theorems/december-inventory.md) · [Reproduction](../reproduction/README.md)
