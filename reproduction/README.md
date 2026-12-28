@@ -30,10 +30,11 @@ python3 check.py
 | GitHub-hosted computer, [December 26, 2026 run](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52038667578) | Release 29/29 · full project 81/81 · LiveTurn 1/1 | **PASS** |
 | Owner's computer, final host report with H_people | Release 29/29 · full project 81/81 · LiveTurn 1/1 · H_people 1/1 | PASS |
 | GitHub-hosted computer, [run with H_people](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52047642270) | Release 29/29 · full project 81/81 · LiveTurn 1/1 · H_people 1/1 | **PASS** |
+| GitHub-hosted computer, [run with the memory path](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52303900054) | Release 29/29 · full project 81/81 · LiveTurn 1/1 · H_people 1/1 · memory path 1/1 | **PASS** |
 | Second computer, operated by the Claude assistant | Memory path 1/1 | PASS within this scope |
 | Independent reviewer | Complete package | Outstanding |
 
-The rebuild record shows full agreement on two computers, partial agreement on a third, and one missing review. The owner's computer and a GitHub computer each rebuild the 112 files of the first four sets. Both report the same theorems and axioms. The third computer rebuilds 70 of the main 111 files because it lacks the Mathlib library. The other 41 files need the library.
+The rebuild record shows full agreement on two computers, partial agreement on a third, and one missing review. The owner's computer rebuilds 112 files, and a GitHub computer rebuilds all 113. Both report the same theorems and axioms. The third computer rebuilds 70 of the main 111 files because it lacks the Mathlib library. The other 41 files need the library.
 
 The missing review calls for a person outside the project to record a name, a computer, a source fingerprint, and a result. The Claude assistant helps prepare the package and writes LiveTurn, the H_people proof, and the memory path proof, so its checks are not independent. Full agreement, partial agreement, and one missing review describe the record honestly.
 
