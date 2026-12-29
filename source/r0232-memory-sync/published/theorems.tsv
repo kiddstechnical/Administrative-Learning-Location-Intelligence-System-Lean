@@ -1,0 +1,424 @@
+kind	origin	module	name	axioms
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.Action._sizeOf_1	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.Action._sizeOf_inst	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.Action.isOwn._sparseCasesOn_1	propext
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.Action.isOwn.match_1	propext
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.Action.isRepair._sparseCasesOn_1	propext
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.Action.isRepair.match_1	propext
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.Action.isSave._sparseCasesOn_1	propext
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.Action.isSave.match_1	propext
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.Cell._sizeOf_1	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.Cell._sizeOf_inst	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.Cell.mk._flat_ctor	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.Row._sizeOf_1	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.Row._sizeOf_inst	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.Row.mk._flat_ctor	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.Tidy.mk._flat_ctor	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.World._sizeOf_1	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.World._sizeOf_inst	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.World.mk._flat_ctor	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.World.run._f	propext
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.World.run._sunfold	propext
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.World.run._unsafe_rec	propext
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.World.run.match_1	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.dropBad.match_1	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq.match_1	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqCell.decEq.match_1	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqRow.decEq.match_1	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.instDecidableSame._aux_1	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.instReprAction.repr.match_1	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.toDup.match_1	propext
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.toMain._sparseCasesOn_1	propext
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.toMain._sparseCasesOn_2	propext
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.toMain.match_1	propext
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.truth.match_1	
+OTHER	AUTO	MemorySync	ALLIS.MemorySync.view.match_1	
+OTHER	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.Action.isOwn.match_1.splitter	propext
+OTHER	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.Action.isRepair.match_1.splitter	propext
+OTHER	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.Action.isSave.match_1.splitter	propext
+OTHER	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.World.run.match_1.splitter	
+OTHER	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.instReprAction.repr.match_1.splitter	
+OTHER	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.truth.match_1.splitter	
+OTHER	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.view.match_1.splitter	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.casesOn	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.clearAlone	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.clearAlone.elim	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.clearAlone.noConfusion	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.ctorElim	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.ctorElimType	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.ctorIdx	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.damage	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.damage.elim	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.damage.noConfusion	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.delete	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.delete.elim	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.delete.noConfusion	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.dropBad	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.dropBad.elim	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.dropBad.noConfusion	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.fair	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.isOwn	propext
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.isRepair	propext
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.isSave	propext
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.noConfusion	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.noConfusionType	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.rec	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.recOn	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.save	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.save.elim	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.save.noConfusion	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.saveAlone	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.saveAlone.elim	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.saveAlone.noConfusion	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.settle	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.settle.elim	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.settle.noConfusion	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.toDup	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.toDup.elim	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.toDup.noConfusion	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.toMain	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.toMain.elim	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.toMain.noConfusion	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Action.who	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Cell	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Cell.casesOn	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Cell.ctorIdx	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Cell.dup	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Cell.gone	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Cell.main	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Cell.mk	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Cell.mk.noConfusion	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Cell.noConfusion	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Cell.noConfusionType	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Cell.rec	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Cell.recOn	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Row	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Row.alone	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Row.casesOn	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Row.ctorIdx	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Row.mk	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Row.mk.noConfusion	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Row.noConfusion	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Row.noConfusionType	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Row.owner	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Row.rec	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Row.recOn	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Row.text	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Same	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Tidy	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Tidy.casesOn	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Tidy.mk	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Tidy.rec	
+OTHER	USER	MemorySync	ALLIS.MemorySync.Tidy.recOn	
+OTHER	USER	MemorySync	ALLIS.MemorySync.World	
+OTHER	USER	MemorySync	ALLIS.MemorySync.World.agree	propext
+OTHER	USER	MemorySync	ALLIS.MemorySync.World.casesOn	
+OTHER	USER	MemorySync	ALLIS.MemorySync.World.cell	
+OTHER	USER	MemorySync	ALLIS.MemorySync.World.chroma	
+OTHER	USER	MemorySync	ALLIS.MemorySync.World.ctorIdx	
+OTHER	USER	MemorySync	ALLIS.MemorySync.World.each	
+OTHER	USER	MemorySync	ALLIS.MemorySync.World.gone	
+OTHER	USER	MemorySync	ALLIS.MemorySync.World.main	
+OTHER	USER	MemorySync	ALLIS.MemorySync.World.mk	
+OTHER	USER	MemorySync	ALLIS.MemorySync.World.mk.noConfusion	
+OTHER	USER	MemorySync	ALLIS.MemorySync.World.noConfusion	
+OTHER	USER	MemorySync	ALLIS.MemorySync.World.noConfusionType	
+OTHER	USER	MemorySync	ALLIS.MemorySync.World.on	
+OTHER	USER	MemorySync	ALLIS.MemorySync.World.put	
+OTHER	USER	MemorySync	ALLIS.MemorySync.World.rec	
+OTHER	USER	MemorySync	ALLIS.MemorySync.World.recOn	
+OTHER	USER	MemorySync	ALLIS.MemorySync.World.run	propext
+OTHER	USER	MemorySync	ALLIS.MemorySync.World.step	propext
+OTHER	USER	MemorySync	ALLIS.MemorySync.act	propext
+OTHER	USER	MemorySync	ALLIS.MemorySync.dropBad	
+OTHER	USER	MemorySync	ALLIS.MemorySync.fix	propext
+OTHER	USER	MemorySync	ALLIS.MemorySync.instDecidableEqAction	
+OTHER	USER	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq	
+OTHER	USER	MemorySync	ALLIS.MemorySync.instDecidableEqCell	
+OTHER	USER	MemorySync	ALLIS.MemorySync.instDecidableEqCell.decEq	
+OTHER	USER	MemorySync	ALLIS.MemorySync.instDecidableEqRow	
+OTHER	USER	MemorySync	ALLIS.MemorySync.instDecidableEqRow.decEq	
+OTHER	USER	MemorySync	ALLIS.MemorySync.instDecidableSame	
+OTHER	USER	MemorySync	ALLIS.MemorySync.instReprAction	
+OTHER	USER	MemorySync	ALLIS.MemorySync.instReprAction.repr	
+OTHER	USER	MemorySync	ALLIS.MemorySync.instReprCell	propext
+OTHER	USER	MemorySync	ALLIS.MemorySync.instReprCell.repr	propext
+OTHER	USER	MemorySync	ALLIS.MemorySync.instReprRow	
+OTHER	USER	MemorySync	ALLIS.MemorySync.instReprRow.repr	
+OTHER	USER	MemorySync	ALLIS.MemorySync.settle	
+OTHER	USER	MemorySync	ALLIS.MemorySync.slot	
+OTHER	USER	MemorySync	ALLIS.MemorySync.toDup	propext
+OTHER	USER	MemorySync	ALLIS.MemorySync.toMain	propext
+OTHER	USER	MemorySync	ALLIS.MemorySync.truth	
+OTHER	USER	MemorySync	ALLIS.MemorySync.view	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.Action.isOwn._sparseCasesOn_1.else_eq	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.Action.isOwn.eq_1	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.Action.isOwn.eq_2	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.Action.isOwn.eq_3	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.Action.isOwn.eq_4	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.Action.isOwn.eq_5	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.Action.isRepair._sparseCasesOn_1.else_eq	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.Action.isRepair.eq_1	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.Action.isRepair.eq_2	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.Action.isRepair.eq_3	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.Action.isRepair.eq_4	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.Action.isRepair.eq_5	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.Action.isSave._sparseCasesOn_1.else_eq	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.Action.isSave.eq_1	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.Action.isSave.eq_2	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.Action.isSave.eq_3	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.Same.eq_1	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.World.agree.eq_1	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.World.cell.eq_1	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.World.on.eq_1	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.World.put.eq_1	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.World.run.eq_1	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.World.run.eq_2	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.World.step.eq_1	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.act.eq_1	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.act.eq_2	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.act.eq_3	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.act.eq_4	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.act.eq_5	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.act.eq_6	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.act.eq_7	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.act.eq_8	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.act.eq_9	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.deleted_never_returns._simp_1_4	propext,Quot.sound
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.dropBad.eq_1	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.fix.eq_1	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_1	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_10	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_100	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_101	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_102	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_11	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_12	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_13	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_14	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_15	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_16	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_17	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_18	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_19	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_2	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_20	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_21	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_22	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_23	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_24	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_25	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_26	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_27	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_28	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_29	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_3	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_30	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_31	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_32	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_33	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_34	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_35	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_36	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_37	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_38	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_39	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_4	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_40	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_41	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_42	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_43	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_44	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_45	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_46	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_47	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_48	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_49	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_5	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_50	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_51	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_52	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_53	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_54	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_55	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_56	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_57	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_58	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_59	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_6	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_60	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_61	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_62	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_63	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_64	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_65	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_66	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_67	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_68	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_69	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_7	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_70	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_71	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_72	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_73	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_74	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_75	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_76	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_77	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_78	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_79	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_8	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_80	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_81	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_82	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_83	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_84	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_85	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_86	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_87	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_88	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_89	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_9	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_90	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_91	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_92	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_93	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_94	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_95	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_96	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_97	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_98	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqAction.decEq._proof_99	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqCell.decEq._proof_1	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqCell.decEq._proof_2	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqCell.decEq._proof_3	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqCell.decEq._proof_4	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqRow.decEq._proof_1	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqRow.decEq._proof_2	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqRow.decEq._proof_3	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.instDecidableEqRow.decEq._proof_4	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.kept_until_own_change._simp_1_4	propext,Quot.sound
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.run_tidy._simp_1_4	propext,Quot.sound
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.settle.eq_1	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.slot.eq_1	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.slot.eq_2	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.step_other._simp_1_2	propext,Quot.sound
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.step_self._simp_1_2	propext,Quot.sound
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.step_tidy._simp_1_2	propext,Quot.sound
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.toDup.eq_1	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.toMain.eq_1	propext
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.truth.eq_1	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.view.eq_1	
+THEOREM	AUTO	MemorySync	ALLIS.MemorySync.view.eq_2	
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.Action.isOwn.match_1.eq_1	propext
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.Action.isOwn.match_1.eq_2	propext
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.Action.isOwn.match_1.eq_3	propext
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.Action.isOwn.match_1.eq_4	propext
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.Action.isOwn.match_1.eq_5	propext
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.Action.isRepair.match_1.eq_1	propext
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.Action.isRepair.match_1.eq_2	propext
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.Action.isRepair.match_1.eq_3	propext
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.Action.isRepair.match_1.eq_4	propext
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.Action.isRepair.match_1.eq_5	propext
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.Action.isSave.match_1.eq_1	propext
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.Action.isSave.match_1.eq_2	propext
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.Action.isSave.match_1.eq_3	propext
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.World.run.match_1.eq_1	
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.World.run.match_1.eq_2	
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.instReprAction.repr.match_1.eq_1	
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.instReprAction.repr.match_1.eq_2	
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.instReprAction.repr.match_1.eq_3	
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.instReprAction.repr.match_1.eq_4	
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.instReprAction.repr.match_1.eq_5	
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.instReprAction.repr.match_1.eq_6	
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.instReprAction.repr.match_1.eq_7	
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.instReprAction.repr.match_1.eq_8	
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.instReprAction.repr.match_1.eq_9	
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.truth.match_1.eq_1	
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.truth.match_1.eq_2	
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.truth.match_1.eq_3	
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.view.match_1.eq_1	
+THEOREM	AUTO	MemorySync	_private.MemorySync.0.ALLIS.MemorySync.view.match_1.eq_2	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.clearAlone.inj	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.clearAlone.injEq	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.clearAlone.sizeOf_spec	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.damage.inj	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.damage.injEq	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.damage.sizeOf_spec	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.delete.inj	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.delete.injEq	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.delete.sizeOf_spec	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.dropBad.inj	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.dropBad.injEq	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.dropBad.sizeOf_spec	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.save.inj	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.save.injEq	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.save.sizeOf_spec	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.saveAlone.inj	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.saveAlone.injEq	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.saveAlone.sizeOf_spec	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.settle.inj	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.settle.injEq	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.settle.sizeOf_spec	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.toDup.inj	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.toDup.injEq	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.toDup.sizeOf_spec	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.toMain.inj	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.toMain.injEq	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Action.toMain.sizeOf_spec	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Cell.mk.inj	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Cell.mk.injEq	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Cell.mk.sizeOf_spec	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Row.mk.inj	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Row.mk.injEq	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Row.mk.sizeOf_spec	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Tidy.main	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.Tidy.rows	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.World.mk.inj	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.World.mk.injEq	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.World.mk.sizeOf_spec	
+THEOREM	USER	MemorySync	ALLIS.MemorySync.World.run.eq_def	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.act_clear_none	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.act_damage_truth	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.act_delete_truth	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.act_repair_truth	propext,Quot.sound
+THEOREM	USER	MemorySync	ALLIS.MemorySync.act_saveAlone_truth	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.act_save_truth	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.agree_mem	propext,Quot.sound
+THEOREM	USER	MemorySync	ALLIS.MemorySync.agree_other	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.agree_tidy	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.copies_match	propext,Quot.sound
+THEOREM	USER	MemorySync	ALLIS.MemorySync.cut_off_then_repaired	propext,Quot.sound
+THEOREM	USER	MemorySync	ALLIS.MemorySync.delete_counts	propext,Quot.sound
+THEOREM	USER	MemorySync	ALLIS.MemorySync.deleted_never_returns	propext,Quot.sound
+THEOREM	USER	MemorySync	ALLIS.MemorySync.dropBad_twice	propext,Quot.sound
+THEOREM	USER	MemorySync	ALLIS.MemorySync.each_keeps_rows	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.each_mem	propext,Quot.sound
+THEOREM	USER	MemorySync	ALLIS.MemorySync.each_other	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.each_tidy	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.fix_main	propext,Quot.sound
+THEOREM	USER	MemorySync	ALLIS.MemorySync.fix_of_same	propext,Quot.sound
+THEOREM	USER	MemorySync	ALLIS.MemorySync.fix_same	propext,Quot.sound
+THEOREM	USER	MemorySync	ALLIS.MemorySync.kept_until_own_change	propext,Quot.sound
+THEOREM	USER	MemorySync	ALLIS.MemorySync.main_none_of_truth	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.others_rows_untouched	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.others_untouched	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.put_keeps_rows	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.put_other	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.put_self	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.put_tidy	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.repair_twice	propext,Classical.choice,Quot.sound
+THEOREM	USER	MemorySync	ALLIS.MemorySync.run_tidy	propext,Quot.sound
+THEOREM	USER	MemorySync	ALLIS.MemorySync.second_save_cut_off_can_lose_it	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.settle_twice	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.single_step_closes_it	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.step_other	propext,Quot.sound
+THEOREM	USER	MemorySync	ALLIS.MemorySync.step_self	propext,Quot.sound
+THEOREM	USER	MemorySync	ALLIS.MemorySync.step_tidy	propext,Quot.sound
+THEOREM	USER	MemorySync	ALLIS.MemorySync.step_truth	propext,Quot.sound
+THEOREM	USER	MemorySync	ALLIS.MemorySync.toDup_twice	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.toMain_twice	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.truth_of_same	propext,Quot.sound
+THEOREM	USER	MemorySync	ALLIS.MemorySync.view_slot	propext
+THEOREM	USER	MemorySync	ALLIS.MemorySync.view_slot_other	propext

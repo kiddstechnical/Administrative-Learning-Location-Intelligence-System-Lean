@@ -2,15 +2,15 @@
 
 The inventory gives each theorem a name, a location, and a list of principles. The name offers a first hint about the subject. The Lean statement itself holds the full meaning. The location links to the exact line in the original file. Readers can open it and see the conditions behind the result.
 
-The principles are the standard axioms of Lean a result depends on, and some results need none. Lean's own helper facts stay in the [published result files](../source/r0222/published), outside this count of 729. Name, location, and principles help a reader find and judge each theorem.
+The principles are the standard axioms of Lean a result depends on, and some results need none. Lean's own helper facts stay in the [published result files](../source/r0222/published), outside this count of 772. Name, location, and principles help a reader find and judge each theorem.
 
 | Axioms used | Stated theorems |
 |---|---:|
-| `propext` | 302 |
-| `Classical.choice`, `Quot.sound`, `propext` | 232 |
+| `propext` | 326 |
+| `Classical.choice`, `Quot.sound`, `propext` | 233 |
 | none | 126 |
-| `Quot.sound`, `propext` | 69 |
-| **Total** | **729** |
+| `Quot.sound`, `propext` | 87 |
+| **Total** | **772** |
 
 | Theorem family | Modules | Stated theorems |
 |---|---:|---:|
@@ -23,6 +23,7 @@ The principles are the standard axioms of Lean a result depends on, and some res
 | How one question is answered | 1 | 15 |
 | H_people | 1 | 27 |
 | Memory path | 1 | 35 |
+| Memory sync | 1 | 43 |
 | Supporting mathematical models | 19 | 231 |
 
 ## Release: authorized adoption
@@ -1103,5 +1104,55 @@ The principles are the standard axioms of Lean a result depends on, and some res
 | `ALLIS.MemoryPath.delete_leaves_others` | [991](../source/r0227-memory-path/MemoryPath.lean#L991) | Quot.sound, propext |
 | `ALLIS.MemoryPath.gone_stays_gone` | [1001](../source/r0227-memory-path/MemoryPath.lean#L1001) | propext |
 | `ALLIS.MemoryPath.deleted_is_not_used` | [1054](../source/r0227-memory-path/MemoryPath.lean#L1054) | Quot.sound, propext |
+
+## Memory sync
+
+### `MemorySync`
+
+| Theorem | Line | Axioms used |
+|---|---:|---|
+| `ALLIS.MemorySync.fix_same` | [157](../source/r0232-memory-sync/MemorySync.lean#L157) | Quot.sound, propext |
+| `ALLIS.MemorySync.fix_main` | [164](../source/r0232-memory-sync/MemorySync.lean#L164) | Quot.sound, propext |
+| `ALLIS.MemorySync.fix_of_same` | [171](../source/r0232-memory-sync/MemorySync.lean#L171) | Quot.sound, propext |
+| `ALLIS.MemorySync.truth_of_same` | [178](../source/r0232-memory-sync/MemorySync.lean#L178) | Quot.sound, propext |
+| `ALLIS.MemorySync.main_none_of_truth` | [181](../source/r0232-memory-sync/MemorySync.lean#L181) | propext |
+| `ALLIS.MemorySync.act_repair_truth` | [185](../source/r0232-memory-sync/MemorySync.lean#L185) | Quot.sound, propext |
+| `ALLIS.MemorySync.act_damage_truth` | [195](../source/r0232-memory-sync/MemorySync.lean#L195) | propext |
+| `ALLIS.MemorySync.act_save_truth` | [200](../source/r0232-memory-sync/MemorySync.lean#L200) | propext |
+| `ALLIS.MemorySync.act_saveAlone_truth` | [205](../source/r0232-memory-sync/MemorySync.lean#L205) | propext |
+| `ALLIS.MemorySync.act_delete_truth` | [209](../source/r0232-memory-sync/MemorySync.lean#L209) | propext |
+| `ALLIS.MemorySync.act_clear_none` | [216](../source/r0232-memory-sync/MemorySync.lean#L216) | propext |
+| `ALLIS.MemorySync.view_slot` | [224](../source/r0232-memory-sync/MemorySync.lean#L224) | propext |
+| `ALLIS.MemorySync.view_slot_other` | [230](../source/r0232-memory-sync/MemorySync.lean#L230) | propext |
+| `ALLIS.MemorySync.put_other` | [239](../source/r0232-memory-sync/MemorySync.lean#L239) | propext |
+| `ALLIS.MemorySync.put_self` | [247](../source/r0232-memory-sync/MemorySync.lean#L247) | propext |
+| `ALLIS.MemorySync.put_keeps_rows` | [253](../source/r0232-memory-sync/MemorySync.lean#L253) | propext |
+| `ALLIS.MemorySync.put_tidy` | [260](../source/r0232-memory-sync/MemorySync.lean#L260) | propext |
+| `ALLIS.MemorySync.each_tidy` | [289](../source/r0232-memory-sync/MemorySync.lean#L289) | propext |
+| `ALLIS.MemorySync.each_other` | [297](../source/r0232-memory-sync/MemorySync.lean#L297) | propext |
+| `ALLIS.MemorySync.each_mem` | [308](../source/r0232-memory-sync/MemorySync.lean#L308) | Quot.sound, propext |
+| `ALLIS.MemorySync.toMain_twice` | [327](../source/r0232-memory-sync/MemorySync.lean#L327) | propext |
+| `ALLIS.MemorySync.dropBad_twice` | [331](../source/r0232-memory-sync/MemorySync.lean#L331) | Quot.sound, propext |
+| `ALLIS.MemorySync.toDup_twice` | [337](../source/r0232-memory-sync/MemorySync.lean#L337) | propext |
+| `ALLIS.MemorySync.settle_twice` | [340](../source/r0232-memory-sync/MemorySync.lean#L340) | propext |
+| `ALLIS.MemorySync.agree_mem` | [344](../source/r0232-memory-sync/MemorySync.lean#L344) | Quot.sound, propext |
+| `ALLIS.MemorySync.agree_other` | [355](../source/r0232-memory-sync/MemorySync.lean#L355) | propext |
+| `ALLIS.MemorySync.agree_tidy` | [360](../source/r0232-memory-sync/MemorySync.lean#L360) | propext |
+| `ALLIS.MemorySync.copies_match` | [365](../source/r0232-memory-sync/MemorySync.lean#L365) | Quot.sound, propext |
+| `ALLIS.MemorySync.repair_twice` | [372](../source/r0232-memory-sync/MemorySync.lean#L372) | Classical.choice, Quot.sound, propext |
+| `ALLIS.MemorySync.others_untouched` | [382](../source/r0232-memory-sync/MemorySync.lean#L382) | propext |
+| `ALLIS.MemorySync.each_keeps_rows` | [385](../source/r0232-memory-sync/MemorySync.lean#L385) | propext |
+| `ALLIS.MemorySync.others_rows_untouched` | [391](../source/r0232-memory-sync/MemorySync.lean#L391) | propext |
+| `ALLIS.MemorySync.step_tidy` | [398](../source/r0232-memory-sync/MemorySync.lean#L398) | Quot.sound, propext |
+| `ALLIS.MemorySync.step_other` | [403](../source/r0232-memory-sync/MemorySync.lean#L403) | Quot.sound, propext |
+| `ALLIS.MemorySync.step_self` | [409](../source/r0232-memory-sync/MemorySync.lean#L409) | Quot.sound, propext |
+| `ALLIS.MemorySync.run_tidy` | [415](../source/r0232-memory-sync/MemorySync.lean#L415) | Quot.sound, propext |
+| `ALLIS.MemorySync.step_truth` | [426](../source/r0232-memory-sync/MemorySync.lean#L426) | Quot.sound, propext |
+| `ALLIS.MemorySync.kept_until_own_change` | [439](../source/r0232-memory-sync/MemorySync.lean#L439) | Quot.sound, propext |
+| `ALLIS.MemorySync.delete_counts` | [453](../source/r0232-memory-sync/MemorySync.lean#L453) | Quot.sound, propext |
+| `ALLIS.MemorySync.deleted_never_returns` | [458](../source/r0232-memory-sync/MemorySync.lean#L458) | Quot.sound, propext |
+| `ALLIS.MemorySync.cut_off_then_repaired` | [483](../source/r0232-memory-sync/MemorySync.lean#L483) | Quot.sound, propext |
+| `ALLIS.MemorySync.second_save_cut_off_can_lose_it` | [505](../source/r0232-memory-sync/MemorySync.lean#L505) | propext |
+| `ALLIS.MemorySync.single_step_closes_it` | [510](../source/r0232-memory-sync/MemorySync.lean#L510) | propext |
 
 [Principal results](README.md) · [Reproduction](../reproduction/README.md) · [Start here](../README.md)

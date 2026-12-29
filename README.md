@@ -11,7 +11,7 @@
 ![Proof source](https://img.shields.io/badge/PROOF_SOURCE-IMPORTED-22c55e?style=for-the-badge)
 ![Lean](https://img.shields.io/badge/LEAN-4.34.0-7c3aed?style=for-the-badge)
 ![October](https://img.shields.io/badge/OCTOBER-24_PRINCIPAL_CHECKS-9333ea?style=for-the-badge)
-![December](https://img.shields.io/badge/DECEMBER-729_STATED_THEOREMS-22c55e?style=for-the-badge)
+![December](https://img.shields.io/badge/DECEMBER-772_STATED_THEOREMS-22c55e?style=for-the-badge)
 ![System](https://img.shields.io/badge/SYSTEM_PROVEN-NO-64748b?style=for-the-badge)
 
 **Kidd's Technical Services · ALLIS**
@@ -22,7 +22,7 @@
 
 # 🧭 Begin here
 
-This companion holds the proofs behind ALLIS, a guide for reading them, and a way to check them. The proofs are original Lean files, and Lean accepts all 729 distinct stated theorems. They describe rules about identity, permission, place, and memory. The guide begins with plain questions before it turns to formal terms. Each table leads from a subject to the exact line in a file.
+This companion holds the proofs behind ALLIS, a guide for reading them, and a way to check them. The proofs are original Lean files, and Lean accepts all 772 distinct stated theorems. They describe rules about identity, permission, place, and memory. The guide begins with plain questions before it turns to formal terms. Each table leads from a subject to the exact line in a file.
 
 The check rebuilds every proof on another computer and compares the results. A passing check covers the rules as written, while DGM stays halted and the whole system stays unproven. Proofs, a reading guide, and a repeatable check give every visitor a place to begin.
 
@@ -34,6 +34,7 @@ The check rebuilds every proof on another computer and compares the results. A p
 | 🧮 Read the original Lean files | [Imported source](source/README.md) |
 | 🧠 Read the H_people proof | [H_people proof](source/r0222-h-people/README.md) |
 | 🔐 Read the memory path proof | [Memory path proof](source/r0227-memory-path/README.md) |
+| 🔁 Read the memory sync proof | [Memory sync proof](source/r0232-memory-sync/README.md) |
 | 🔁 Reproduce the original mathematics | [Reproduction guide](reproduction/README.md) |
 | 🌐 Understand ALLIS | [Primary architecture repository](https://github.com/kiddstechnical/ALLIS-Administrative-Learning-and-Location-Intelligence-System) |
 

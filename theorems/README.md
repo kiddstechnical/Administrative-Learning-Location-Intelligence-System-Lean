@@ -2,7 +2,7 @@
 
 The principal results cover controlled change, trusted conversation, and separate domains. Controlled change asks whether a proposal can approve itself. One rule in this family is false, and its counterexample stays in view. Trusted conversation asks who supplies a person's identity. The server does, and ordinary chat gives no power to govern or reveal SECRET information.
 
-Separate domains keep static maps and people records out of the modeled conversation packet. Each result links to its original line, and the [December inventory](december-inventory.md) lists all 729 stated theorems. Controlled change, trusted conversation, and separate domains account for the 24 results below.
+Separate domains keep static maps and people records out of the modeled conversation packet. Each result links to its original line, and the [December inventory](december-inventory.md) lists all 772 stated theorems. Controlled change, trusted conversation, and separate domains account for the 24 results below.
 
 ## R1 — authorized adoption
 

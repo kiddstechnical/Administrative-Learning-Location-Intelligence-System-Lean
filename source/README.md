@@ -1,8 +1,8 @@
 # 🧮 Imported Lean source
 
-The source folder holds the signed release, the full project, and three later files. The signed release names 29 Lean files, and its manifest lists their fingerprints. The published manifest matches the one named in the final report byte for byte. The full project holds 81 files and includes many of the same proofs. Its DGM files describe a halted design and give no authority to act.
+The source folder holds the signed release, the full project, and four later files. The signed release names 29 Lean files, and its manifest lists their fingerprints. The published manifest matches the one named in the final report byte for byte. The full project holds 81 files and includes many of the same proofs. Its DGM files describe a halted design and give no authority to act.
 
-The three later files are LiveTurn, HPeople, and MemoryPath. Each comes after release R0222, so none belongs to its signed proofs. Signed release, full project, and later files stay apart so each keeps its own meaning.
+The four later files are LiveTurn, HPeople, MemoryPath, and MemorySync. Each comes after release R0222, so none belongs to its signed proofs. Signed release, full project, and later files stay apart so each keeps its own meaning.
 
 | Material | Contents |
 |---|---|
@@ -13,6 +13,7 @@ The three later files are LiveTurn, HPeople, and MemoryPath. Each comes after re
 | [Final report](r0222/ALLIS-FINAL-LEAN-REPORT.md) | Original December 26 report |
 | [H_people proof](r0222-h-people/README.md) | 1 supplemental file with its own report and check, written after the release |
 | [Memory path proof](r0227-memory-path/README.md) | 1 supplemental file with its own report and check, about release R0227 |
+| [Memory sync proof](r0232-memory-sync/README.md) | 1 supplemental file with its own report and check, about release R0232 |
 | [Rebuild script](r0222/reproduce.py) | Verifies hashes, rebuilds the proofs, and compares the results |
 | [Signed release manifest](r0222-signed-manifest) | 32 file hashes, with the three project configuration files |
 
