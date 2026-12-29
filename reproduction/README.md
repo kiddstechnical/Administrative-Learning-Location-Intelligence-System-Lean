@@ -35,10 +35,10 @@ python3 check.py
 | GitHub-hosted computer, [run with the memory path](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52303900054) | Release 29/29 · full project 81/81 · LiveTurn 1/1 · H_people 1/1 · memory path 1/1 | **PASS** |
 | Second computer, operated by the Claude assistant | Memory path 1/1 · memory sync 1/1 | PASS within this scope |
 | Owner's computer, December 29, 2026 | Memory sync 1/1 | PASS |
-| GitHub-hosted computer, run with the memory sync | Complete set | Pending |
+| GitHub-hosted computer, [run with the memory sync](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52575903147) | Release 29/29 · full project 81/81 · LiveTurn 1/1 · H_people 1/1 · memory path 1/1 · memory sync 1/1 | **PASS** |
 | Independent reviewer | Complete package | Outstanding |
 
-The rebuild record shows full agreement on two computers, partial agreement on a third, and one missing review. The owner's computer rebuilds 113 files, and a GitHub computer rebuilds the same count. Both report the same theorems and axioms. The third computer rebuilds 70 of the main 111 files because it lacks the Mathlib library. The other 41 files need the library.
+The rebuild record shows full agreement on two computers, partial agreement on a third, and one missing review. The owner's computer rebuilds 113 files, and a GitHub computer rebuilds all 114. Both report the same theorems and axioms. The third computer rebuilds 70 of the main 111 files because it lacks the Mathlib library. The other 41 files need the library.
 
 The missing review calls for a person outside the project to record a name, a computer, a source fingerprint, and a result. The Claude assistant helps prepare the package and writes LiveTurn, the H_people proof, the memory path proof, and the memory sync proof, so its checks are not independent. Full agreement, partial agreement, and one missing review describe the record honestly.
 

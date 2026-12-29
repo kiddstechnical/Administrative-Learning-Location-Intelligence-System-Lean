@@ -17,7 +17,7 @@ Zero axioms of its own means the project adds no unproven assumptions to Lean. M
 | Memory path stated theorems | 35 |
 | Memory sync stated theorems | 43 |
 | Distinct stated theorems | **772** |
-| Including generated facts | 1,378 |
+| Including generated facts | 1,460 |
 | Uses of `sorry` | 0 |
 | ALLIS-declared axioms | 0 |
 | Installed program identity checks, release R0222 | 607/607 reported |
